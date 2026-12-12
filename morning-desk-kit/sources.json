@@ -1,0 +1,329 @@
+{
+  "_help": "Feeds for each part of the edition. Add, remove or reorder freely. Run `python build_edition.py --check-feeds` to see which ones answer. Google News search feeds (news.google.com/rss/search?q=...) work for almost any topic: change the words after q= and keep when:1d or when:2d for freshness.",
+  "banner": [
+    {
+      "name": "ScienceDaily: Weird World",
+      "url": "https://www.sciencedaily.com/rss/strange_offbeat/weird_world.xml"
+    },
+    {
+      "name": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/feeds/latest"
+    },
+    {
+      "name": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/rss.xml"
+    }
+  ],
+  "essay": {
+    "theology": [
+      {
+        "name": "Church Life Journal",
+        "url": "https://churchlifejournal.nd.edu/feed/"
+      },
+      {
+        "name": "Plough",
+        "url": "https://www.plough.com/en/rss"
+      },
+      {
+        "name": "Mere Orthodoxy",
+        "url": "https://mereorthodoxy.com/feed"
+      },
+      {
+        "name": "Comment Magazine",
+        "url": "https://comment.org/feed/"
+      }
+    ],
+    "philosophy": [
+      {
+        "name": "Aeon",
+        "url": "https://aeon.co/feed.rss"
+      },
+      {
+        "name": "Psyche",
+        "url": "https://psyche.co/feed.rss"
+      },
+      {
+        "name": "1000-Word Philosophy",
+        "url": "https://1000wordphilosophy.com/feed/"
+      }
+    ],
+    "ideas": [
+      {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/feed/"
+      },
+      {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/feed/"
+      },
+      {
+        "name": "Aeon",
+        "url": "https://aeon.co/feed.rss"
+      },
+      {
+        "name": "Knowable Magazine",
+        "url": "https://knowablemagazine.org/rss"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "count": 4,
+      "max_age_hours": 36,
+      "feeds": [
+        {
+          "name": "BBC News",
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/xml/rss/all.xml"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/rss"
+        },
+        {
+          "name": "NPR",
+          "url": "https://feeds.npr.org/1004/rss.xml"
+        }
+      ]
+    },
+    {
+      "id": "kenya-africa",
+      "title": "Kenya & Africa",
+      "count": 4,
+      "max_age_hours": 36,
+      "feeds": [
+        {
+          "name": "Capital FM Kenya",
+          "url": "https://www.capitalfm.co.ke/news/feed/"
+        },
+        {
+          "name": "Kenya News Agency",
+          "url": "https://www.kenyanews.go.ke/feed/"
+        },
+        {
+          "name": "Google News: Kenya",
+          "url": "https://news.google.com/rss/search?q=Kenya+when:1d&hl=en-KE&gl=KE&ceid=KE:en"
+        },
+        {
+          "name": "BBC Africa",
+          "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml"
+        },
+        {
+          "name": "Africanews",
+          "url": "https://www.africanews.com/feed/rss"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "count": 3,
+      "max_age_hours": 36,
+      "feeds": [
+        {
+          "name": "BBC Business",
+          "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+        },
+        {
+          "name": "Capital FM Business",
+          "url": "https://www.capitalfm.co.ke/business/feed/"
+        },
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/business/rss"
+        },
+        {
+          "name": "Google News: Kenya business",
+          "url": "https://news.google.com/rss/search?q=Kenya+economy+OR+shilling+OR+CBK+OR+NSE+when:2d&hl=en-KE&gl=KE&ceid=KE:en"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "Artificial intelligence",
+      "count": 4,
+      "max_age_hours": 48,
+      "feeds": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        },
+        {
+          "name": "Google News: AI safety",
+          "url": "https://news.google.com/rss/search?q=%22AI+safety%22+OR+%22AI+risk%22+when:2d&hl=en&gl=US&ceid=US:en",
+          "prefix": "AI scare: "
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Industry pulse",
+      "count": 3,
+      "max_age_hours": 72,
+      "feeds": [
+        {
+          "name": "TechCabal",
+          "url": "https://techcabal.com/feed/"
+        },
+        {
+          "name": "Google News: refurbished, e-waste, repair",
+          "url": "https://news.google.com/rss/search?q=%22refurbished+laptops%22+OR+e-waste+OR+%22right+to+repair%22+when:3d&hl=en&gl=US&ceid=US:en"
+        },
+        {
+          "name": "Google News: memory and PC prices",
+          "url": "https://news.google.com/rss/search?q=DRAM+OR+%22PC+prices%22+OR+%22laptop+shipments%22+when:3d&hl=en&gl=US&ceid=US:en"
+        },
+        {
+          "name": "Google News: Kenya ICT",
+          "url": "https://news.google.com/rss/search?q=Kenya+ICT+OR+Konza+OR+%22ICT+Authority%22+OR+tender+when:3d&hl=en-KE&gl=KE&ceid=KE:en"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Science & discovery",
+      "count": 3,
+      "max_age_hours": 72,
+      "feeds": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/rss/top/science.xml"
+        },
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/feed/"
+        },
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/rss-feed/"
+        }
+      ]
+    }
+  ],
+  "fiction": {
+    "_help": "Stories come mainly from catalogue/african_fiction.json (verified, free-to-read African fiction and true stories). Each day: one piece first published before 2000, one recent piece of fiction, and one true story (memoir, personal essay or narrative reportage) or a new post from a storytelling blog. Feeds marked \"kind\": \"blog\" (Bikozulu, Magunga) supply the third slot; other feeds supply the recent-fiction slot about half the time (new_post_share). Add African writers' blogs or magazines here with their country and region (North, West, Central, East, Southern, Islands). Feeds that also carry poetry or essays have an 'include' list. Feeds added on 2026-12-12 could not be tested from the build machine; run `python build_edition.py --check-feeds` once and drop any that fail.",
+    "new_post_share": 0.5,
+    "feeds": [
+      {
+        "name": "Bikozulu",
+        "url": "https://bikozulu.co.ke/feed/",
+        "author": "Jackson Biko",
+        "country": "Kenya",
+        "region": "East",
+        "kind": "blog"
+      },
+      {
+        "name": "Isele Magazine",
+        "url": "https://iselemagazine.com/feed/",
+        "country": "Nigeria",
+        "region": "West"
+      },
+      {
+        "name": "The Kalahari Review",
+        "url": "https://kalaharireview.com/feed",
+        "country": "Africa (various)",
+        "region": ""
+      },
+      {
+        "name": "Brittle Paper fiction",
+        "url": "https://brittlepaper.com/category/fiction/feed/",
+        "country": "Africa (various)",
+        "region": ""
+      },
+      {
+        "name": "Lolwe",
+        "url": "https://lolwe.org/feed/",
+        "country": "Kenya",
+        "region": "East",
+        "include": [
+          "fiction",
+          "short story",
+          "story"
+        ]
+      },
+      {
+        "name": "Doek! Literary Magazine",
+        "url": "https://doeklitmag.com/feed/",
+        "country": "Namibia",
+        "region": "Southern",
+        "include": [
+          "fiction",
+          "short story",
+          "story"
+        ]
+      },
+      {
+        "name": "Munyori Literary Journal",
+        "url": "https://munyori.org/feed/",
+        "country": "Zimbabwe",
+        "region": "Southern",
+        "include": [
+          "fiction",
+          "short story",
+          "story"
+        ]
+      },
+      {
+        "name": "Omenana",
+        "url": "https://omenana.com/feed/",
+        "country": "Africa (various)",
+        "region": ""
+      },
+      {
+        "name": "African Writer Magazine",
+        "url": "https://www.africanwriter.com/feed/",
+        "country": "Africa (various)",
+        "region": "",
+        "include": [
+          "fiction",
+          "short story",
+          "story"
+        ]
+      },
+      {
+        "name": "The JRB fiction",
+        "url": "https://johannesburgreviewofbooks.com/category/fiction/feed/",
+        "country": "Africa (various)",
+        "region": ""
+      },
+      {
+        "name": "ArabLit fiction",
+        "url": "https://arablit.org/category/fiction/feed/",
+        "country": "North Africa & Sudan (in translation)",
+        "region": "North"
+      },
+      {
+        "name": "The Shallow Tales Review",
+        "url": "https://theshallowtalesreview.com.ng/feed/",
+        "country": "Nigeria",
+        "region": "West",
+        "include": [
+          "fiction",
+          "short story",
+          "story"
+        ]
+      },
+      {
+        "name": "Magunga",
+        "url": "https://www.magunga.com/feed/",
+        "author": "Magunga Williams",
+        "country": "Kenya",
+        "region": "East",
+        "kind": "blog"
+      }
+    ]
+  }
+}

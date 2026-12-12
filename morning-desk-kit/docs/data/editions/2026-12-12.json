@@ -1,0 +1,322 @@
+{
+ "banner": {
+  "headline": "Olo: a colour that only a handful of humans have ever seen",
+  "source": "BBC Science Focus",
+  "summary": "In 2025, vision scientists at UC Berkeley fired precisely aimed laser pulses at individual cone cells in volunteers' retinas, stimulating only the green-sensitive ones, something natural light can never do. The volunteers reported a blue-green of impossible saturation that sits outside the normal range of human colour vision. The team named it 'olo', after the binary 0-1-0 for which of the eye's three cone types was switched on. You cannot see it on this screen, and no paint can make it. It exists only when a laser is drawing directly on your eye.",
+  "url": "https://www.sciencefocus.com/news/weirdest-science-2025"
+ },
+ "date": "2026-12-12",
+ "essay": {
+  "body": [
+   "In 1959 the French zoologist Pierre-Paul Grassé was trying to solve a puzzle that had bothered naturalists for a century. Termite mounds in Africa can rise several metres, with ventilation shafts, nurseries, fungus gardens and chambers arranged with something that looks very much like intent. Yet no termite carries a blueprint. No termite supervises. The individual insect is nearly blind and has a brain smaller than a pinhead. So who is the architect?",
+   "Grassé's answer was that the architect is the structure itself. He coined a word for it, stigmergie, from the Greek stigma, a mark or sign, and ergon, work. His definition was compact: the stimulation of workers by the very performance they have achieved. A termite does not decide to build a pillar. It picks up a pellet of soil, works it with saliva that carries a chemical scent, and drops it. Other termites are drawn to drop their pellets where pellets already lie, because the scent is strongest there. A small heap attracts more soil and becomes a column. When two columns grow close, the scent drifting between them nudges builders to lean their deposits inward, and the columns meet in an arch. Nobody planned the arch. The half-finished work told each passing termite what to do next.",
+   "The insight is that the memory of the colony is not stored in any termite. It is stored in the mud. The environment becomes a shared notebook, and each worker reads the latest page and adds a line.",
+   "Ants make the idea even clearer. A forager that finds food lays a pheromone trail on the way home; others follow it and reinforce it with their own. Trails evaporate, so a path that stops being used fades away. In a well-known set of experiments in the late 1980s, researchers gave Argentine ant colonies two bridges of different lengths to a food source. The colonies reliably settled on the shorter one. Ants on the short bridge completed round trips sooner, so that bridge gathered scent faster, which drew more ants, which laid more scent. No single ant knew anything about distance. The colony as a whole solved a shortest-path problem.",
+   "That result did not stay in biology. In 1992 the Italian computer scientist Marco Dorigo turned it into ant colony optimisation, a family of algorithms in which simulated ants leave simulated pheromone on candidate solutions. Variants have been used for vehicle routing, scheduling and network traffic. Some of the logistics that move goods through ports and warehouses owe a small debt to insects following their noses.",
+   "Once you have the word, you start seeing stigmergy among people. Walk across almost any university lawn and you will find a bare strip of earth where the paving does not go. Planners call these desire paths. Nobody votes on them. The first few walkers flatten the grass slightly, the flattened strip looks like a path, and the next walker takes it. Wikipedia works the same way. An article marked as a stub, or a sentence flagged 'citation needed', is an unfinished pillar that invites the next contributor to add a pellet. Open-source software runs on bug reports and half-written functions that tell strangers where to put their effort. The economist Friedrich Hayek made a related argument in 1945 about prices: a rising price carries information about scarcity to people who will never learn why it rose, and they adjust their behaviour anyway. A price is a trace left in the environment.",
+   "Stigmergy has a darker side. It amplifies whatever gets started, good or bad. Army ants navigate largely by following the trail of the ant ahead. Occasionally a group loses the main column and the leaders begin following the stragglers, closing the trail into a loop. The result is an ant mill: hundreds or thousands of ants marching in a circle, sometimes for hours, until many die of exhaustion. Naturalists described these mills more than a century ago. The colony cannot step back and notice that the trail leads nowhere, because no one in the colony has the job of stepping back. Human versions are easy to find. A shortcut becomes the path, the path becomes the process, and the process outlives anyone who remembers why it started.",
+   "Philosophers have taken up a version of this idea under the name of the extended mind. In a 1998 paper, Andy Clark and David Chalmers argued that a notebook a person consults constantly can work as part of their memory. Stigmergy is the social version: a group can think with its surroundings. The shared drive, the whiteboard by the workshop door, the label on a shelf of laptops waiting for repair all carry instructions that no one has to repeat out loud.",
+   "Which leaves a practical question for anyone who runs anything. Much of what an organisation does is not directed by meetings or memos. It is directed by traces: the state of the queue, the layout of the stockroom, the half-done job left on the bench at five o'clock. Those traces will steer the next person whether or not anyone designed them. Termites cannot choose what their mud says. People can. Try walking through your own place of work and asking what the environment is telling everyone to do next, and whether that is the message you would choose."
+  ],
+  "dek": "A French zoologist watching termites in 1959 coined a word for coordination that needs no coordinator. Once you know it, you start seeing it everywhere, from lawn footpaths to Wikipedia to the way an office actually runs.",
+  "kind": "Long-form idea",
+  "reading_minutes": 5,
+  "title": "Stigmergy, or how termites build without a plan"
+ },
+ "generated_at": "2026-12-12T09:15:00Z",
+ "markets": {
+  "as_of": "Closing levels for Friday 11 December; Bitcoin as of Saturday morning",
+  "rows": [
+   {
+    "change": "steady",
+    "dir": "flat",
+    "label": "USD / KES",
+    "value": "130.13"
+   },
+   {
+    "change": "7.7% wk",
+    "dir": "down",
+    "label": "Brent crude (Feb)",
+    "value": "$84.54"
+   },
+   {
+    "change": "0.8% wk",
+    "dir": "down",
+    "label": "Gold",
+    "value": "$3,753"
+   },
+   {
+    "change": "under pressure",
+    "dir": "down",
+    "label": "Bitcoin",
+    "value": "$47,583"
+   },
+   {
+    "change": "~3% wk",
+    "dir": "down",
+    "label": "S&P 500",
+    "value": "7,066"
+   },
+   {
+    "change": "0.05 pt Fri",
+    "dir": "down",
+    "label": "US 10-year yield",
+    "value": "4.88%"
+   }
+  ],
+  "sources": [
+   {
+    "name": "CBK via Kenya Calculators",
+    "url": "https://kenyacalculators.co.ke/exchange-rates/"
+   },
+   {
+    "name": "NordFX",
+    "url": "https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-14-18-2026"
+   },
+   {
+    "name": "VistaP Global",
+    "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
+   }
+  ]
+ },
+ "nba": {
+  "games": [
+   {
+    "loser": "San Antonio Spurs",
+    "loser_score": 84,
+    "note": "Boston won its first NBA Cup at Hinkle Fieldhouse in Indianapolis. Jayson Tatum was named Cup MVP (14 points, 18 rebounds), Paul George scored 15 of his 22 in the fourth quarter, and Victor Wembanyama's 30 wasn't enough as the Spurs lost the Cup final for the second year running.",
+    "tag": "NBA Cup final",
+    "winner": "Boston Celtics",
+    "winner_score": 94
+   },
+   {
+    "loser": "Denver Nuggets",
+    "loser_score": 117,
+    "note": "A blowout at Chase Center: Yaxel Lendeborg led everyone with 25 points, 9 rebounds and 8 assists, and Stephen Curry added 23. Nikola Jokić was held to 18.",
+    "tag": "Late from Thursday",
+    "winner": "Golden State Warriors",
+    "winner_score": 142
+   }
+  ],
+  "night_of": "Friday 11 December",
+  "notes": [
+   {
+    "headline": "The MVP debate",
+    "source": "CBS Sports",
+    "summary": "Fans are split over whether George, the closer, was robbed of the award. Boston won despite shooting 35%, by taking 19 more shots than San Antonio. The Cup final doesn't count in the standings, and the full schedule resumes tonight.",
+    "url": "https://www.cbssports.com/nba/news/nba-cup-final-spurs-celtics/live/"
+   },
+   {
+    "headline": "Recap and highlights",
+    "source": "NBA.com",
+    "summary": "Full recap of the championship game.",
+    "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates"
+   }
+  ]
+ },
+ "on_this_day": {
+  "headline": "12 December 1901: the first radio signal crosses the Atlantic",
+  "source": "Wikipedia",
+  "summary": "At Signal Hill in St John's, Newfoundland, Guglielmo Marconi listened through an earpiece wired to an antenna flown from a kite and heard three faint clicks: the letter S in Morse, sent from Poldhu in Cornwall about 3,500 km away. Some scientists doubted he had really heard it, but within a few years wireless was crossing oceans routinely. It is a fitting date to share with Jamhuri Day.",
+  "url": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+ },
+ "quote": {
+  "author": "Augustine of Hippo",
+  "context": "Written around 397–400 by an African bishop in Hippo Regius, today's Annaba in Algeria. Book XI is one of the earliest sustained attempts in Western thought to treat time itself as a philosophical problem, and it still shows up in modern physics and philosophy debates.",
+  "text": "What then is time? If no one asks me, I know what it is. If I wish to explain it to him who asks, I do not know.",
+  "work": "Confessions, Book XI"
+ },
+ "schema": 1,
+ "sections": [
+  {
+   "id": "world",
+   "items": [
+    {
+     "headline": "Gadi Eisenkot sworn in as Israel's prime minister, ending the Netanyahu era",
+     "source": "The Teletext",
+     "summary": "The Knesset backed the former military chief's coalition 58–50 on Thursday, unseating Benjamin Netanyahu. Markets read it as a sign that the Iran war could wind down, which helped push oil to a four-month low.",
+     "url": "http://www.teletext.ca/world/2026/12/11/headlines.html"
+    },
+    {
+     "headline": "Trump says Putin has agreed to a holiday ceasefire in Ukraine",
+     "source": "NewsLantern",
+     "summary": "Fighting is to pause from 31 December to 2 January and again from 6 to 8 January. The same day, a car bomb in central Kyiv killed Brigadier General Serhii Sirchenko and other senior officers, the highest-ranking Ukrainian soldier killed in years.",
+     "url": "https://newslantern.com/archive/2026-12-11"
+    },
+    {
+     "headline": "Nvidia under fire in Washington over chips reaching China",
+     "source": "NPR",
+     "summary": "CEO Jensen Huang faced the House Intelligence Committee over alleged diversion of advanced AI chips to China, and the Justice Department charged a Chinese CEO with smuggling Nvidia chips. Separately, the Senate moved to pass a funding bill to avoid a government shutdown.",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6075896/the-news-roundup-for-december-11-2026"
+    },
+    {
+     "headline": "Xi will attend the G20 summit in Florida",
+     "source": "US News / Reuters",
+     "summary": "Beijing confirmed the trip, and China and Britain agreed to expand military cooperation, a sign of shifting alignments as Washington's relations with several allies fray.",
+     "url": "https://www.usnews.com/news/world"
+    }
+   ],
+   "title": "World"
+  },
+  {
+   "id": "kenya-africa",
+   "items": [
+    {
+     "headline": "Kenya marks its 63rd Jamhuri Day at Nyayo Stadium",
+     "source": "Eastleigh Voice",
+     "summary": "President Ruto said the country must acknowledge and account for the painful events of 2024 and 2025, and pointed to a steady shilling, doubled reserves and low inflation as signs of stability. This year's theme is Infrastructure and Innovation.",
+     "url": "https://eastleighvoice.co.ke/live/434222/live-blog-kenya-marks-63rd-jamhuri-day-at-nyayo-national-stadium"
+    },
+    {
+     "headline": "Jamhuri Day puts Ruto's anti-corruption record to a KSh 1 trillion test",
+     "source": "People Daily",
+     "summary": "People Daily weighs the President's claims for eCitizen, e-procurement and the Treasury Single Account against the scale of losses still being reported.",
+     "url": "https://peopledaily.digital/inside-politics/jamhuri-day-2026-rutos-anti-corruption-promises-face-the-ksh1t-test"
+    },
+    {
+     "headline": "IMF completes Egypt's final loan reviews, releasing $2.3 billion",
+     "source": "Amwal Al Ghad",
+     "summary": "The money closes out Egypt's programme. Net reserves had already hit a record $57.6 billion at the end of November.",
+     "url": "https://en.amwalalghad.com/imf-completes-final-egypt-loan-reviews-unlocks-2-3-bln-in-funding/"
+    },
+    {
+     "headline": "Ugandan crew killed in a helicopter crash in Somalia",
+     "source": "The Independent (Uganda)",
+     "summary": "The crash adds to the toll on Ugandan personnel serving with the African Union mission there.",
+     "url": "https://www.independent.co.ug/ugandan-crew-killed-in-somali-helicopter-crash/"
+    }
+   ],
+   "title": "Kenya & Africa"
+  },
+  {
+   "id": "business",
+   "items": [
+    {
+     "headline": "The Fed hikes, and Wall Street has its worst day in weeks",
+     "source": "VistaP Global",
+     "summary": "The Fed raised rates and signalled two more hikes in 2027 after US inflation held at 3.7%. The Dow fell 1,587 points (3.1%) on Thursday; Friday was mixed, and all three major indexes ended the week down about 3%.",
+     "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
+    },
+    {
+     "headline": "Doubts grow over who pays for the AI build-out",
+     "source": "Everhint",
+     "summary": "Nvidia-backed Nscale paused construction of a West Virginia data centre for lack of funding, and chip stocks fell: TSMC lost 4.7%, and ASML, Infineon and STMicro fell 3 to 6%.",
+     "url": "https://www.everhint.com/stock-market-news-december-11-2026-pre-market-last-10-hours-pacific-time/"
+    },
+    {
+     "headline": "Oil slides to around $85 a barrel, ahead of Kenya's fuel review on 14 December",
+     "source": "The Kenya Times",
+     "summary": "Brent hit its lowest level since August on hopes for peace with Iran. With the shilling steady near 130 to the dollar, EPRA's Monday review could bring relief from Nairobi's current KSh 226.96 for a litre of super petrol.",
+     "url": "https://thekenyatimes.com/business/global-oil-prices-drop"
+    }
+   ],
+   "title": "Business"
+  },
+  {
+   "id": "ai",
+   "items": [
+    {
+     "headline": "AI scare: Anthropic says catastrophic AI risks have grown",
+     "source": "Al Jazeera",
+     "summary": "Citing its unreleased 'Model 7', the company raised its misalignment risk rating from 'very low' to 'low', reportedly delayed training of its next frontier model by at least six weeks, and moved more than 100 staff to alignment and security work.",
+     "url": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+    },
+    {
+     "headline": "AI-written code that passes its tests can still be unsafe",
+     "source": "AI Weekly",
+     "summary": "Nvidia researchers found that about 5.9% of AI-generated GPU (CUDA) kernels that passed their tests still contained memory-safety violations. Passing the tests is not the same as being safe to ship.",
+     "url": "https://aiweekly.co/alerts/nvidia-59-of-ai-written-cuda-kernels-pass-tests-but-are-unsafe"
+    },
+    {
+     "headline": "DeepMind releases AlphaFold Kinome",
+     "source": "AI Weekly",
+     "summary": "The model maps cell-signalling activity, with more than 150 million kinase-site predictions across six species. It is a step from predicting protein shapes toward predicting what proteins do.",
+     "url": "https://aiweekly.co/alerts/deepminds-alphafold-kinome-maps-150m-kinase-signaling-hits"
+    },
+    {
+     "headline": "Google launches Gemini Transcribe 1 for speech-to-text in 93 languages",
+     "source": "AI Weekly",
+     "summary": "It offers batch and real-time models, and developers can add up to 1,000 custom terms, which is useful for product names and local vocabulary.",
+     "url": "https://aiweekly.co/alerts/google-debuts-gemini-transcribe-1-with-93-languages-22-wer"
+    }
+   ],
+   "title": "Artificial intelligence"
+  },
+  {
+   "id": "industry",
+   "items": [
+    {
+     "headline": "Memory chip prices are easing, but RAM kits won't get cheaper until 2028",
+     "source": "Gizmochina",
+     "summary": "DDR5 chip spot prices have fallen for five straight weeks, yet retail 32 GB kits remain at records and TrendForce sees no real relief before 2028. For a refurbisher, that keeps upgrading machines expensive and keeps the value of used RAM, and of refurbished machines sold with it, high.",
+     "url": "https://www.gizmochina.com/2026/12/10/falling-ddr5-chip-prices-finally-offer-little-hope-for-lower-ram-prices-before-2028/"
+    },
+    {
+     "headline": "Konza Technopolis is at the centre of Jamhuri's 'Infrastructure and Innovation' push",
+     "source": "KBC",
+     "summary": "The government is showcasing the Konza National Data Centre, Konza Cloud and its innovation hubs. The public sector's cloud build-out is a steady source of ICT supply and support tenders worth watching.",
+     "url": "https://www.kbc.co.ke/konza-technopolis-advances-kenyas-global-digital-economy-ambition/"
+    },
+    {
+     "headline": "EU and EIB put €433m behind Vodafone's network across Africa",
+     "source": "fundsforNGOs",
+     "summary": "The money funds 5,500 mobile sites and fibre to 463,000 homes. Over time, more connectivity means more devices to support, refurbish and eventually retire.",
+     "url": "https://news.fundsforngos.org/2026/12/09/eu-eib-back-vodafone-433m-5500-mobile-sites-fiber-463000-homes-africa/"
+    }
+   ],
+   "title": "Industry pulse"
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "headline": "Paper wasps recognise faces with 'face cells' like ours",
+     "source": "Newswise / Wake Forest University",
+     "summary": "A study in Cell found neurons in the rice-grain-sized brains of northern paper wasps that fire selectively for wasp faces, coding identity much as primate brains do. The ability evolved independently, which suggests faces are a problem brains keep solving the same way.",
+     "url": "https://www.newswise.com/articles/specialized-brain-cells-help-wasps-recognize-other-wasp-faces"
+    },
+    {
+     "headline": "Venus may still bear the scars of ancient oceans",
+     "source": "ScienceAlert",
+     "summary": "A new paper in Earth & Planetary Science Letters reads channels, polygons and wrinkle ridges on Venus as possible marine features, which revives a debate that a 2024 Cambridge study had tilted toward 'never wet'. Upcoming NASA and ESA missions could settle it.",
+     "url": "https://www.sciencealert.com/hell-world-venus-may-have-once-had-oceans-across-90-of-its-hot-dry-surface"
+    },
+    {
+     "headline": "Look up tomorrow night: the Geminids peak on 13–14 December",
+     "source": "NASA",
+     "summary": "It is the year's strongest meteor shower, with up to around 50 meteors an hour under dark skies and almost no moonlight. From Nairobi, the best views come after midnight on Sunday night and before dawn on Monday.",
+     "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/"
+    }
+   ],
+   "title": "Science & discovery"
+  },
+  {
+   "id": "fiction",
+   "title": "Fiction & stories",
+   "items": [
+    {
+     "headline": "The Shipwrecked Sailor",
+     "author": "Anonymous Egyptian scribe",
+     "source": "Project Gutenberg (Petrie, Egyptian Tales I)",
+     "url": "https://www.gutenberg.org/ebooks/7386.html.images",
+     "summary": "A ship's officer, sent to cheer his anxious master, tells how he was once washed up alone on an island ruled by a giant golden serpent.",
+     "cta": "Read the story",
+     "tag": "From the archive",
+     "meta": "Egypt · c. 1900 BC · translated from Middle Egyptian by W. M. Flinders Petrie (1895) · tale"
+    },
+    {
+     "headline": "Small Hotels, Big Skies",
+     "author": "Jackson Biko",
+     "source": "Bikozulu",
+     "url": "https://bikozulu.co.ke/2026/11/24/small-hotels-big-skies/",
+     "summary": "Biko on the quiet pleasure of a small hotel in a small town: a room that has not set out to change your life, just a bed, a door that locks and a wide sky outside.",
+     "cta": "Read the story",
+     "tag": "Recent",
+     "meta": "Kenya · 2026"
+    }
+   ]
+  }
+ ],
+ "weekday": "Saturday",
+ "generator": "claude"
+}

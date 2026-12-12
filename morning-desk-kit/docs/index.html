@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Desk</title>
+<meta name="description" content="A daily reading digest that keeps every morning's edition in an archive. Each edition opens with a curiosity banner and a rotating essay on theology, philosophy or an unfamiliar idea, then briefings on world, African and business news, markets, AI, industry, science, three free stories a day (an older piece, new fiction and a true story), history and NBA results. Readers pick any past date from the archive. It reads like a personal morning newspaper or newsletter archive.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout: masthead and archive controls, a full-width curiosity banner, then a reading column beside a slim rail (quote, markets, on this day, scores). */
+  --paper:#F4F5F2;
+  --surface:#FFFFFF;
+  --ink:#17212B;
+  --muted:#5A6571;
+  --rule:#DADFE2;
+  --accent:#5B3F9E;
+  --accent-soft:#EEE9F8;
+  --up:#1E7A4C;
+  --down:#B2362E;
+  --display:"Newsreader", Georgia, "Times New Roman", serif;
+  --body:"Newsreader", Georgia, "Times New Roman", serif;
+  --ui:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#111418; --surface:#181C22; --ink:#E6E8EB; --muted:#9BA5B0; --rule:#2B313A;
+    --accent:#B49CF0; --accent-soft:#241E35; --up:#5DC48F; --down:#F27F76;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#111418; --surface:#181C22; --ink:#E6E8EB; --muted:#9BA5B0; --rule:#2B313A;
+  --accent:#B49CF0; --accent-soft:#241E35; --up:#5DC48F; --down:#F27F76;
+  color-scheme: dark;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: no-preference){ html{scroll-behavior:smooth} }
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.55}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+button,select{font:inherit}
+
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px 64px}
+
+/* Masthead */
+.mast{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 24px;padding:28px 0 16px;border-bottom:1px solid var(--ink)}
+.mast-title{margin:0;font-family:var(--display);font-weight:600;font-size:40px;line-height:1.05;letter-spacing:-0.01em}
+.mast-meta{margin:6px 0 0;font-family:var(--ui);font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-family:var(--ui);font-size:14px}
+.controls label{color:var(--muted)}
+.controls select{background:var(--surface);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:7px 10px;min-width:12rem;max-width:min(26rem,100%);text-overflow:ellipsis}
+@media (max-width: 560px){ .controls{width:100%} .controls select{flex:1 1 100%;order:-1;min-width:0;max-width:100%} .controls label{display:none} }
+.btn{background:var(--surface);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:7px 12px;cursor:pointer;font-family:var(--ui);font-size:14px;line-height:1.2}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn[disabled]{opacity:.45;cursor:default;border-color:var(--rule);color:var(--ink)}
+
+.contents{display:flex;flex-wrap:wrap;gap:6px 14px;padding:12px 0;border-bottom:1px solid var(--rule);font-family:var(--ui);font-size:13px}
+.contents button{background:none;border:0;padding:2px 0;color:var(--muted);cursor:pointer;font-family:var(--ui);font-size:13px}
+.contents button:hover{color:var(--accent);text-decoration:underline}
+
+.status{margin:28px 0;padding:18px 20px;border:1px dashed var(--rule);border-radius:10px;font-family:var(--ui);font-size:15px;color:var(--muted)}
+
+/* Banner */
+.banner{margin:28px 0 8px;padding:26px 28px;background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:4px 12px 12px 4px}
+.banner h2{margin:6px 0 10px;font-family:var(--display);font-weight:600;font-size:30px;line-height:1.2;text-wrap:balance}
+.banner p{margin:0 0 12px;max-width:70ch}
+
+.label{font-family:var(--ui);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.label .count{color:var(--muted);font-weight:500;letter-spacing:.04em}
+
+/* Two-column layout */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:48px;margin-top:28px;align-items:start}
+.main{display:flex;flex-direction:column;gap:40px;min-width:0}
+.rail{display:flex;flex-direction:column;gap:20px;min-width:0}
+@media (max-width: 920px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:40px}
+}
+/* At-a-glance strip: markets and NBA, shown on phones and narrow screens only */
+.glance{display:none;margin-top:20px;padding:12px 14px;background:var(--surface);border:1px solid var(--rule);border-radius:10px;font-family:var(--ui);font-size:14px;font-variant-numeric:tabular-nums}
+.glance{font-size:13px}
+.glance .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px}
+.glance .chip{overflow:hidden;text-overflow:ellipsis}
+.glance .row .more,.glance .row .k.head{grid-column:1/-1}
+.glance .row + .row{margin-top:10px;padding-top:10px;border-top:1px solid var(--rule)}
+.glance .chip{flex:0 0 auto;white-space:nowrap;padding:2px 0}
+.glance .k{color:var(--muted)}
+.glance .up{color:#1F7A4D} .glance .down{color:#B3261E}
+.glance a.more{flex:0 0 auto;color:var(--muted);white-space:nowrap}
+@media (prefers-color-scheme: dark){ .glance .up{color:#5BC48C} .glance .down{color:#F28B82} }
+@media (max-width: 920px){ .glance{display:block} }
+
+/* Essay */
+.essay h2{margin:8px 0 8px;font-family:var(--display);font-weight:600;font-size:32px;line-height:1.15;text-wrap:balance}
+.essay .dek{margin:0 0 18px;font-style:italic;color:var(--muted);font-size:19px;max-width:65ch}
+.essay-body{max-width:65ch;font-size:19px;line-height:1.66}
+.essay-body p{margin:0 0 1em}
+.essay-body.collapsed p:nth-child(n+4){display:none}
+.essay-meta{font-family:var(--ui);font-size:13px;color:var(--muted);margin:0 0 14px}
+
+/* News sections */
+.section{border-top:1px solid var(--rule);padding-top:14px}
+.items{display:flex;flex-direction:column;gap:22px;margin-top:14px}
+.item h3{margin:0 0 6px;font-family:var(--display);font-weight:600;font-size:21px;line-height:1.28;text-wrap:balance}
+.item h3 a{text-decoration:none}
+.item h3 a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.item p{margin:0 0 6px;max-width:68ch}
+.src{font-family:var(--ui);font-size:13px;color:var(--accent);text-decoration:none}
+.item .byline{margin:0 0 6px;font-family:var(--ui);font-size:13px;color:var(--muted)}
+.src:hover{text-decoration:underline}
+
+/* Rail cards */
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:18px 18px 16px}
+.card .label{display:block;margin-bottom:10px}
+.quote blockquote{margin:0;font-family:var(--display);font-size:21px;line-height:1.4;font-style:italic}
+.quote .who{margin:10px 0 8px;font-family:var(--ui);font-size:14px;font-weight:500}
+.quote .ctx{margin:0;font-size:16px;color:var(--muted)}
+
+.mkt{width:100%;border-collapse:collapse;font-family:var(--ui);font-size:14px;font-variant-numeric:tabular-nums}
+.mkt td{padding:7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.mkt tr:last-child td{border-bottom:0}
+.mkt td.v{text-align:right;font-weight:600;white-space:nowrap;padding-left:10px}
+.mkt td.c{text-align:right;white-space:nowrap;padding-left:10px;min-width:5.5rem}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--muted)}
+.fine{margin:10px 0 0;font-family:var(--ui);font-size:12px;color:var(--muted);line-height:1.5}
+.fine a{color:var(--muted)}
+
+.otd h3{margin:0 0 6px;font-family:var(--display);font-weight:600;font-size:19px;line-height:1.3}
+.otd p{margin:0 0 8px;font-size:16px}
+
+.games{display:flex;flex-direction:column;gap:12px;margin:0;padding:0;list-style:none}
+.game{padding-bottom:12px;border-bottom:1px solid var(--rule)}
+.game:last-child{border-bottom:0;padding-bottom:0}
+.score{display:grid;grid-template-columns:1fr auto;gap:2px 12px;font-family:var(--ui);font-size:15px;font-variant-numeric:tabular-nums}
+.score .w{font-weight:600}
+.score .l{color:var(--muted)}
+.score .n{text-align:right}
+.game .note{margin:6px 0 0;font-size:15px;line-height:1.45}
+.tag{display:inline-block;font-family:var(--ui);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:2px 8px;margin-bottom:6px}
+.nba-notes{margin-top:14px;display:flex;flex-direction:column;gap:10px}
+.nba-notes p{margin:0;font-size:15px;line-height:1.45}
+.nba-notes strong{font-family:var(--ui);font-size:14px}
+
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--rule);font-family:var(--ui);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--paper);font-family:var(--ui);font-size:14px;padding:10px 16px;border-radius:8px;max-width:calc(100% - 32px)}
+[hidden]{display:none !important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <h1 class="mast-title">The Morning Desk</h1>
+      <p class="mast-meta" id="mast-meta">Daily edition</p>
+    </div>
+    <div class="controls" role="group" aria-label="Archive">
+      <button class="btn" id="prev" type="button" disabled>&larr; Earlier</button>
+      <label for="archive">Archive</label>
+      <select id="archive" disabled><option>Loading…</option></select>
+      <button class="btn" id="next" type="button" disabled>Later &rarr;</button>
+    </div>
+  </header>
+  <nav class="contents" id="contents" aria-label="Sections in this edition" hidden></nav>
+  <div class="status" id="status" role="status">Loading editions…</div>
+  <div id="edition" hidden></div>
+  <footer>
+    <span id="foot-left">New edition every morning at 9:34, Nairobi time.</span>
+    <span>
+      <button class="btn" id="copy-one" type="button" disabled>Download this edition (JSON)</button>
+      <button class="btn" id="copy-all" type="button" disabled>Download whole archive (JSON)</button>
+    </span>
+  </footer>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var ROTATION = "Essays rotate: theology on Monday, Thursday and Sunday; philosophy on Tuesday and Friday; a long-form idea on Wednesday and Saturday.";
+  var RAIL_KEYS = { quote:1, markets:1, on_this_day:1, nba:1 };
+
+  var toc = [], current = null, currentData = null, loadSeq = 0;
+
+  function $(id){ return document.getElementById(id); }
+  function h(tag, attrs){
+    var el = document.createElement(tag);
+    if (attrs) for (var k in attrs){
+      var v = attrs[k];
+      if (v == null || v === false) continue;
+      if (k === "class") el.className = v;
+      else if (k === "text") el.textContent = v;
+      else el.setAttribute(k, v);
+    }
+    for (var i = 2; i < arguments.length; i++){
+      var kid = arguments[i];
+      if (kid == null || kid === false) continue;
+      if (Array.isArray(kid)) kid.forEach(function(c){ if (c != null) el.append(c instanceof Node ? c : document.createTextNode(String(c))); });
+      else el.append(kid instanceof Node ? kid : document.createTextNode(String(kid)));
+    }
+    return el;
+  }
+  function str(v){ return (typeof v === "string" || typeof v === "number") ? String(v) : ""; }
+  function safeUrl(u){ return (typeof u === "string" && /^https?:\/\//i.test(u)) ? u : null; }
+  function link(url, text, cls){
+    var u = safeUrl(url);
+    if (!u) return document.createTextNode(text);
+    return h("a", { href: u, target: "_blank", rel: "noopener noreferrer", "class": cls || null }, text);
+  }
+  function setStatus(msg){
+    var s = $("status");
+    s.textContent = msg || "";
+    s.hidden = !msg;
+  }
+  function toast(msg){
+    var t = $("toast");
+    t.textContent = msg; t.hidden = false;
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function(){ t.hidden = true; }, 2600);
+  }
+  function fmtDate(iso){
+    var p = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+    if (!p) return str(iso);
+    var d = new Date(Date.UTC(+p[1], +p[2]-1, +p[3], 12));
+    try {
+      return d.toLocaleDateString("en-GB", { weekday:"long", day:"numeric", month:"long", year:"numeric", timeZone:"UTC" });
+    } catch(e){ return iso; }
+  }
+  function shortDate(iso){
+    var p = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+    if (!p) return str(iso);
+    var d = new Date(Date.UTC(+p[1], +p[2]-1, +p[3], 12));
+    try { return d.toLocaleDateString("en-GB", { weekday:"short", day:"numeric", month:"short", timeZone:"UTC" }); }
+    catch(e){ return iso; }
+  }
+  function monthKey(iso){
+    var p = /^(\d{4})-(\d{2})/.exec(iso || "");
+    if (!p) return "";
+    var d = new Date(Date.UTC(+p[1], +p[2]-1, 1, 12));
+    try { return d.toLocaleDateString("en-GB", { month:"long", year:"numeric", timeZone:"UTC" }); } catch(e){ return p[1]+"-"+p[2]; }
+  }
+
+  /* ---------- Archive controls ---------- */
+  function renderArchive(){
+    var sel = $("archive");
+    sel.textContent = "";
+    if (!toc.length){ sel.append(h("option", null, "No editions yet")); sel.disabled = true; syncNav(); return; }
+    var group = null, gKey = null;
+    toc.forEach(function(t){
+      var mk = monthKey(t.date);
+      if (mk !== gKey){ group = h("optgroup", { label: mk }); sel.append(group); gKey = mk; }
+      var label = shortDate(t.date) + (t.banner ? " · " + t.banner : "");
+      if (label.length > 70) label = label.slice(0, 68) + "…";
+      group.append(h("option", { value: t.date }, label));
+    });
+    sel.disabled = false;
+    syncNav();
+  }
+  function syncNav(){
+    var sel = $("archive");
+    if (current) sel.value = current;
+    var i = toc.findIndex(function(t){ return t.date === current; });
+    $("prev").disabled = !(i >= 0 && i < toc.length - 1);
+    $("next").disabled = !(i > 0);
+    $("copy-all").disabled = !toc.length;
+  }
+  function go(date){ if (date) location.hash = "ed-" + date; }
+  $("archive").addEventListener("change", function(e){ go(e.target.value); });
+  $("prev").addEventListener("click", function(){
+    var i = toc.findIndex(function(t){ return t.date === current; });
+    if (i >= 0 && i < toc.length - 1) go(toc[i+1].date);
+  });
+  $("next").addEventListener("click", function(){
+    var i = toc.findIndex(function(t){ return t.date === current; });
+    if (i > 0) go(toc[i-1].date);
+  });
+
+  function route(){
+    if (!toc.length) return;
+    var m = /^#ed-(\d{4}-\d{2}-\d{2})$/.exec(location.hash);
+    var want = (m && toc.some(function(t){ return t.date === m[1]; })) ? m[1] : toc[0].date;
+    if (want !== current) loadEdition(want);
+    else syncNav();
+  }
+  window.addEventListener("hashchange", route);
+
+  function loadEdition(date){
+    current = date;
+    syncNav();
+    currentData = null;
+    var seq = ++loadSeq;
+    fetch("data/editions/" + date + ".json", { cache: "no-cache" })
+      .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function(e){ if (seq !== loadSeq) return; setStatus(""); renderEdition(e, date); })
+      .catch(function(err){
+        if (seq !== loadSeq) return;
+        setStatus("The edition for " + fmtDate(date) + " couldn't load (" + err.message + ").");
+        $("edition").hidden = true;
+      });
+  }
+
+  /* ---------- Rendering ---------- */
+  function itemEl(it){
+    var url = safeUrl(it && it.url);
+    var headline = str(it && it.headline);
+    var cta = str(it && it.cta) || "Read the full article";
+    return h("article", { "class": "item" },
+      it && it.tag ? h("span", { "class": "tag" }, str(it.tag)) : null,
+      h("h3", null, url ? link(url, headline) : headline),
+      it && it.author ? h("p", { "class": "byline" }, "by " + str(it.author) + (it.source ? " · " + str(it.source) : "")) : null,
+      it && it.meta ? h("p", { "class": "byline" }, str(it.meta)) : null,
+      it && it.summary ? h("p", null, str(it.summary)) : null,
+      url ? link(url, cta + (it.source ? " at " + str(it.source) : "") + " ↗", "src") : null
+    );
+  }
+  function sectionId(s, i){ return "sec-" + (str(s.id) || ("s" + i)).replace(/[^a-z0-9-]/gi, "-").toLowerCase(); }
+
+  function renderEdition(e, date){
+    currentData = e;
+    var root = $("edition");
+    root.textContent = "";
+    var nav = $("contents");
+    nav.textContent = "";
+    var navTargets = [];
+
+    var idx = toc.findIndex(function(t){ return t.date === date; });
+    var num = idx >= 0 ? (toc.length - idx) : null;
+    $("mast-meta").textContent = fmtDate(date) + (num ? " · Edition " + num : "");
+    document.title = "The Morning Desk";
+
+    // Banner
+    if (e.banner && e.banner.headline){
+      var b = e.banner;
+      root.append(h("section", { "class": "banner", id: "sec-banner" },
+        h("span", { "class": "label" }, "The thing you'd never otherwise find"),
+        h("h2", null, str(b.headline)),
+        b.summary ? h("p", null, str(b.summary)) : null,
+        safeUrl(b.url) ? link(b.url, "Read more" + (b.source ? " at " + str(b.source) : "") + " ↗", "src") : null
+      ));
+      navTargets.push(["sec-banner", "Banner"]);
+    }
+
+    // At-a-glance strip (phones): markets and last night's NBA
+    var gm = (e.markets && Array.isArray(e.markets.rows)) ? e.markets.rows : [];
+    var gg = (e.nba && Array.isArray(e.nba.games)) ? e.nba.games : [];
+    if (gm.length || gg.length){
+      var jump = function(id, text){
+        var b = h("a", { "class": "more", href: "#" + id }, text);
+        b.addEventListener("click", function(ev){ ev.preventDefault(); var el = document.getElementById(id); if (el) el.scrollIntoView({ block: "start" }); });
+        return b;
+      };
+      var strip = h("section", { "class": "glance", "aria-label": "Markets and basketball at a glance" });
+      if (gm.length){
+        strip.append(h("div", { "class": "row" }, gm.map(function(r){
+          var dir = r.dir === "up" ? "up" : r.dir === "down" ? "down" : "";
+          return h("span", { "class": "chip", title: str(r.label) + " " + str(r.value) + (r.change ? " (" + str(r.change) + ")" : "") },
+            h("span", { "class": "k" }, str(r.label).replace(/\s*\(.*?\)/g, "").replace("US 10-year yield", "US 10-yr") + " "), str(r.value),
+            dir ? h("span", { "class": dir }, " " + (dir === "up" ? "\u25B2" : "\u25BC")) : null);
+        }).concat([jump("sec-markets", "Details \u2193")])));
+      }
+      if (gg.length){
+        var short = function(n){ var w = str(n).trim().split(/\s+/); return w[w.length - 1] || str(n); };
+        strip.append(h("div", { "class": "row" }, [h("span", { "class": "chip k head" }, "NBA" + (e.nba.night_of ? " \u00b7 " + str(e.nba.night_of) : ""))].concat(gg.slice(0, 8).map(function(g){
+          return h("span", { "class": "chip" }, short(g.winner) + " " + str(g.winner_score) + "\u2013" + str(g.loser_score) + " " + short(g.loser));
+        })).concat([jump("sec-nba", "All games \u2193")])));
+      }
+      root.append(strip);
+    }
+
+    var layout = h("div", { "class": "layout" });
+    var main = h("div", { "class": "main" });
+    var rail = h("aside", { "class": "rail", "aria-label": "At a glance" });
+    layout.append(main, rail);
+    root.append(layout);
+
+    // Essay
+    if (e.essay && e.essay.title){
+      var es = e.essay;
+      var paras = Array.isArray(es.body) ? es.body : [];
+      var body = h("div", { "class": "essay-body" + (paras.length > 3 ? " collapsed" : ""), id: "essay-body" },
+        paras.map(function(p){ return h("p", null, str(p)); }));
+      var more = null;
+      if (paras.length > 3){
+        more = h("button", { "class": "btn", type: "button", "aria-expanded": "false", "aria-controls": "essay-body" },
+          "Read the full essay" + (es.reading_minutes ? " (" + str(es.reading_minutes) + " min)" : ""));
+        more.addEventListener("click", function(){
+          var open = body.classList.toggle("collapsed") === false;
+          more.setAttribute("aria-expanded", open ? "true" : "false");
+          more.textContent = open ? "Show less" : "Read the full essay" + (es.reading_minutes ? " (" + str(es.reading_minutes) + " min)" : "");
+        });
+      }
+      main.append(h("section", { "class": "essay", id: "sec-essay" },
+        h("span", { "class": "label" }, (e.weekday ? str(e.weekday) + " essay · " : "Essay · ") + str(es.kind || "")),
+        h("h2", null, str(es.title)),
+        es.dek ? h("p", { "class": "dek" }, str(es.dek)) : null,
+        es.byline ? h("p", { "class": "essay-meta" }, str(es.byline)) : null,
+        (!paras.length && es.author) ? h("p", { "class": "essay-meta" }, "by " + str(es.author) + (es.source ? " \u00b7 " + str(es.source) : "")) : null,
+        paras.length ? body : null, more,
+        safeUrl(es.url) ? h("p", null, link(es.url, (paras.length ? "Source" : "Read the essay") + (es.source ? " at " + str(es.source) : "") + " \u2197", "src")) : null
+      ));
+      navTargets.push(["sec-essay", "Essay"]);
+    }
+
+    // News sections (any number, any topic)
+    // Stories sit right after the essay; news follows
+    var secs = (Array.isArray(e.sections) ? e.sections : []).slice();
+    secs.sort(function(a, b){ return (b && b.id === "fiction" ? 1 : 0) - (a && a.id === "fiction" ? 1 : 0); });
+    secs.forEach(function(s, i){
+      if (!s || !Array.isArray(s.items) || !s.items.length) return;
+      var id = sectionId(s, i);
+      main.append(h("section", { "class": "section", id: id },
+        h("h2", { "class": "label" }, str(s.title), " ", h("span", { "class": "count" }, "· " + s.items.length)),
+        h("div", { "class": "items" }, s.items.map(itemEl))
+      ));
+      navTargets.push([id, str(s.title)]);
+    });
+
+    // Rail: quote
+    if (e.quote && e.quote.text){
+      var q = e.quote;
+      rail.append(h("section", { "class": "card quote", id: "sec-quote" },
+        h("span", { "class": "label" }, "Anchor quote"),
+        h("blockquote", null, "“" + str(q.text) + "”"),
+        h("p", { "class": "who" }, "— " + str(q.author) + (q.work ? ", " : ""), q.work ? h("cite", null, str(q.work)) : null),
+        q.context ? h("p", { "class": "ctx" }, str(q.context)) : null
+      ));
+      navTargets.push(["sec-quote", "Quote"]);
+    }
+
+    // Rail: markets
+    if (e.markets && Array.isArray(e.markets.rows) && e.markets.rows.length){
+      var m = e.markets;
+      var tbody = h("tbody", null, m.rows.map(function(r){
+        var dir = r.dir === "up" ? "up" : r.dir === "down" ? "down" : "flat";
+        var arrow = dir === "up" ? "▲ " : dir === "down" ? "▼ " : "";
+        return h("tr", null,
+          h("td", null, str(r.label)),
+          h("td", { "class": "v" }, str(r.value)),
+          h("td", { "class": "c " + dir }, r.change ? arrow + str(r.change) : "")
+        );
+      }));
+      var srcs = Array.isArray(m.sources) ? m.sources : [];
+      var fine = h("p", { "class": "fine" }, m.as_of ? str(m.as_of) + ". " : "", srcs.length ? "Sources: " : "");
+      srcs.forEach(function(s, i){ if (i) fine.append(", "); fine.append(link(s.url, str(s.name))); });
+      rail.append(h("section", { "class": "card", id: "sec-markets" },
+        h("span", { "class": "label" }, "Markets"),
+        h("table", { "class": "mkt" }, tbody),
+        fine
+      ));
+      navTargets.push(["sec-markets", "Markets"]);
+    }
+
+    // Rail: on this day
+    if (e.on_this_day && e.on_this_day.headline){
+      var o = e.on_this_day;
+      rail.append(h("section", { "class": "card otd", id: "sec-otd" },
+        h("span", { "class": "label" }, "On this day"),
+        h("h3", null, str(o.headline)),
+        o.summary ? h("p", null, str(o.summary)) : null,
+        safeUrl(o.url) ? link(o.url, "More" + (o.source ? " at " + str(o.source) : "") + " ↗", "src") : null
+      ));
+      navTargets.push(["sec-otd", "On this day"]);
+    }
+
+    // Rail: NBA
+    if (e.nba && ((Array.isArray(e.nba.games) && e.nba.games.length) || (Array.isArray(e.nba.notes) && e.nba.notes.length))){
+      var n = e.nba;
+      var games = h("ul", { "class": "games" }, (n.games || []).map(function(g){
+        return h("li", { "class": "game" },
+          g.tag ? h("span", { "class": "tag" }, str(g.tag)) : null,
+          h("div", { "class": "score" },
+            h("span", { "class": "w" }, str(g.winner)), h("span", { "class": "w n" }, str(g.winner_score)),
+            h("span", { "class": "l" }, str(g.loser)), h("span", { "class": "l n" }, str(g.loser_score))
+          ),
+          g.note ? h("p", { "class": "note" }, str(g.note)) : null
+        );
+      }));
+      var notes = h("div", { "class": "nba-notes" }, (n.notes || []).map(function(it){
+        return h("p", null, h("strong", null, str(it.headline) + ". "), str(it.summary || ""), " ",
+          safeUrl(it.url) ? link(it.url, (str(it.source) || "Source") + " ↗", "src") : null);
+      }));
+      rail.append(h("section", { "class": "card", id: "sec-nba" },
+        h("span", { "class": "label" }, "Basketball" + (n.night_of ? " · " + str(n.night_of) : "")),
+        games, notes
+      ));
+      navTargets.push(["sec-nba", "Basketball"]);
+    }
+
+    // Contents strip (buttons scroll, so the address keeps pointing at this edition)
+    navTargets.forEach(function(t){
+      var btn = h("button", { type: "button" }, t[1]);
+      btn.addEventListener("click", function(){ var el = document.getElementById(t[0]); if (el) el.scrollIntoView({ block: "start" }); });
+      nav.append(btn);
+    });
+    nav.hidden = !navTargets.length;
+
+    var made = e.generated_at ? new Date(e.generated_at) : null;
+    var who = e.generator === "standalone" ? "Built by the backup script. " : e.generator === "claude" ? "Written by Claude. " : "";
+    $("foot-left").textContent = who + (made && !isNaN(made) ? "Compiled " + made.toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", timeZone: "Africa/Nairobi" }) + " Nairobi time. " : "") + ROTATION;
+    $("copy-one").disabled = false;
+    root.hidden = false;
+  }
+
+  /* ---------- Export ---------- */
+  $("copy-one").addEventListener("click", function(){
+    if (!current) return;
+    var a = document.createElement("a");
+    a.href = "data/editions/" + current + ".json"; a.download = current + ".json";
+    document.body.append(a); a.click(); a.remove();
+  });
+  $("copy-all").addEventListener("click", function(){
+    if (!toc.length) return;
+    var btn = $("copy-all"); btn.disabled = true; toast("Gathering " + toc.length + " editions\u2026");
+    Promise.all(toc.map(function(t){
+      return fetch("data/editions/" + t.date + ".json").then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; });
+    })).then(function(list){
+      var blob = new Blob([JSON.stringify(list.filter(Boolean), null, 1)], { type: "application/json" });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob); a.download = "morning-desk-archive.json";
+      document.body.append(a); a.click(); a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(a.href); }, 5000);
+      toast("Downloaded " + list.filter(Boolean).length + " editions.");
+    }).then(function(){ btn.disabled = false; });
+  });
+
+  /* ---------- Start ---------- */
+  fetch("data/toc.json", { cache: "no-cache" })
+    .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function(list){
+      toc = (Array.isArray(list) ? list : []).filter(function(t){ return t && typeof t.date === "string"; })
+        .sort(function(a, b){ return a.date < b.date ? 1 : -1; });
+      renderArchive();
+      if (!toc.length){ setStatus("No editions yet. Run build_edition.py to make the first one."); return; }
+      route();
+    })
+    .catch(function(err){ setStatus("The archive index couldn't load (" + err.message + "). If you opened this file directly, serve the folder instead: python -m http.server -d docs"); });
+})();
+</script>
+</body>
+</html>
