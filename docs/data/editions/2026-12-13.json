@@ -1,0 +1,416 @@
+{
+ "banner": {
+  "headline": "The platypus hides a color trick that was supposed to belong only to birds",
+  "source": "AOL / Biology Letters",
+  "summary": "Looking at platypus fur under an electron microscope, researchers found its pigment is packed into hollow, spherical capsules — a structure that in birds produces brilliant iridescence and was thought never to occur in mammals. The platypus is a plain brown animal with no shimmer to show for it, which has left the team genuinely puzzled; one guess is the hollow capsules once insulated an aquatic ancestor. Of roughly 120 mammals checked, including the platypus’s cousin the echidna, none other had them.",
+  "url": "https://www.aol.com/lifestyle/platypus-already-mysterious-animal-study-134146476.html"
+ },
+ "date": "2026-12-13",
+ "essay": {
+  "body": [
+   "This third Sunday of Advent carries an odd name. Gaudete — “rejoice” — the first word of the old Latin introit, lifted from Paul’s letter to the Philippians: “Rejoice in the Lord always; again I will say, rejoice.” In many churches a single rose-colored candle is lit among the deep purples of the wreath, a small break of warmth in a season otherwise given to waiting and restraint. The oddity is not the color. It is the grammar. Rejoice is an imperative. The church, on this day, does not invite joy, or hope for it, or describe it. It commands it.",
+   "There is something strange about ordering a feeling. We can be told to shut a door or hold our tongue, because those are things we do. But joy is not obviously a thing we do; it seems to happen to us, or fail to, the way weather does. To command it sounds like commanding someone to be taller. And yet scripture issues the order again and again, and it does so, pointedly, in the least promising circumstances. Paul most likely wrote those words from a prison cell. The command to rejoice is not the reflex of a man having a good week.",
+   "Augustine, four centuries later, gives the first deep answer to the puzzle. For him joy is never free-floating; it is the taste of a love that has found its proper object. “You have made us for yourself,” runs the most quoted sentence he ever wrote, “and our heart is restless until it rests in you.” On this account you cannot simply manufacture joy, any more than you can decide to find a stranger beautiful. Joy is what happens when desire comes to rest in the right place. The restless heart is not yet joyful because it is resting on the wrong things, or on nothing at all.",
+   "Thomas Aquinas, writing in the thirteenth century, tightens the logic. In the Summa he treats joy — gaudium — not as a virtue you practice but as a fruit, an effect that charity produces in the soul almost as a by-product. Joy is caused by love; love rests in the presence of the beloved, and that resting is joy. This quietly dissolves the paradox. The command to rejoice is not really a command to feel a certain way on cue. It is a command about where to place your love. Tend the cause, and the effect will follow; you cannot squeeze the fruit into being, but you can care for the tree.",
+   "That still leaves the awkward matter of timing. Advent is a season of not-yet. It rehearses the long centuries of waiting before Bethlehem and points past Christmas to a second coming still outstanding. How does one rejoice inside a wait? Bernard of Clairvaux, the great twelfth-century abbot, offered an answer that has quietly shaped the season ever since. He spoke of three comings of Christ, not two. There is the coming in the flesh, long past; the coming in glory, still ahead; and between them a “middle coming,” hidden, in which Christ arrives now, in spirit and in power, in the individual soul. The wait, for Bernard, is not empty. Something is already arriving in it.",
+   "This is why Advent joy is not mere nostalgia for a manger, nor only a down payment on a future we may not see in our lifetimes. It is a present tense. The modern theologian Jürgen Moltmann, writing in the long shadow of the twentieth century’s catastrophes, argued that Christian faith lives essentially toward the future — that hope is not a mild appendix to belief but the key in which the whole of it is set. Joy, on this reading, is what hope feels like from the inside. It is the capacity to rejoice in something promised and not yet possessed, which is a very different act from cheerfulness about present conditions.",
+   "The distinction matters, because commanded joy is easy to confuse with its counterfeits. It is not the forced brightness that papers over grief, nor the instruction, so common now, to perform contentment. Paul in his chains is not pretending the chains are comfortable. The joy the tradition describes is stubborn rather than sunny: it keeps its footing precisely where circumstances give no reason for it, because its reason lies elsewhere. It is closer to defiance than to mood. That is also why it can be commanded at all — not as a feeling summoned from nothing, but as a refusal to let the present have the last word about what is ultimately true.",
+   "Which returns us to the rose candle, burning a little out of place among the purple. It is a small liturgical argument: that even in the middle of waiting, even in the dark stretch of the year, there is already ground for joy, if one knows where to look for it. Augustine would say the ground is a love that has finally found its rest. Aquinas would call the joy its fruit. Bernard would point to the quiet arrival happening now, beneath the surface of the ordinary. Gaudete does not ask anyone to feel what they do not feel. It asks them to turn — toward the cause — and to trust that joy, which cannot be commanded directly, will come the only way it ever comes: as the overflow of a love set on the right thing."
+  ],
+  "dek": "On the third Sunday of Advent the church is told, of all things, to rejoice. What kind of feeling can be ordered — and what the tradition has made of the paradox.",
+  "kind": "Theology",
+  "reading_minutes": 5,
+  "title": "The Commanded Joy"
+ },
+ "generated_at": "2026-12-13T03:02:00Z",
+ "generator": "claude",
+ "markets": {
+  "as_of": "Close, 11 December 2026 (Kenya figures as of 10 December close)",
+  "rows": [
+   {
+    "change": "steady",
+    "dir": "flat",
+    "label": "USD / KES (CBK)",
+    "value": "130.09"
+   },
+   {
+    "change": "-0.6% day",
+    "dir": "down",
+    "label": "NSE 20 Share Index",
+    "value": "4,067.28"
+   },
+   {
+    "change": "-0.1% day",
+    "dir": "down",
+    "label": "NASI (All-Share)",
+    "value": "233.77"
+   },
+   {
+    "change": "-6.0% day",
+    "dir": "down",
+    "label": "Brent crude",
+    "value": "$84.77"
+   },
+   {
+    "change": "+0.7% day",
+    "dir": "up",
+    "label": "Gold (spot)",
+    "value": "$3,720/oz"
+   },
+   {
+    "change": "-1.7% day",
+    "dir": "down",
+    "label": "Bitcoin",
+    "value": "$46,497"
+   },
+   {
+    "change": "+0.3% day",
+    "dir": "up",
+    "label": "S&P 500",
+    "value": "7,066.17"
+   },
+   {
+    "change": "-5 bps day",
+    "dir": "down",
+    "label": "US 10-year yield",
+    "value": "4.88%"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Serrari / Central Bank of Kenya market brief",
+    "url": "https://serrarigroup.com/ke/market-brief/2026-12-11"
+   },
+   {
+    "name": "Trading Economics (Brent)",
+    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   },
+   {
+    "name": "Portfolio Terminal (US close)",
+    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+   }
+  ]
+ },
+ "nba": {
+  "games": [
+   {
+    "loser": "Cleveland",
+    "loser_score": 89,
+    "note": "Miami buried Cleveland by 50 in the night’s most lopsided result.",
+    "tag": "Blowout",
+    "winner": "Miami",
+    "winner_score": 139
+   },
+   {
+    "loser": "Denver",
+    "loser_score": 117,
+    "note": "The Warriors poured in 142 at home against Denver.",
+    "tag": "Blowout",
+    "winner": "Golden State",
+    "winner_score": 142
+   },
+   {
+    "loser": "New Orleans",
+    "loser_score": 116,
+    "note": "Brooklyn needed an extra period to hold off New Orleans.",
+    "tag": "Overtime",
+    "winner": "Brooklyn",
+    "winner_score": 121
+   },
+   {
+    "loser": "LA Lakers",
+    "loser_score": 119,
+    "note": "Utah edged the Lakers by a single point.",
+    "winner": "Utah",
+    "winner_score": 120
+   },
+   {
+    "loser": "Indiana",
+    "loser_score": 105,
+    "note": "Washington survived Indiana by one.",
+    "winner": "Washington",
+    "winner_score": 106
+   },
+   {
+    "loser": "Minnesota",
+    "loser_score": 106,
+    "note": "Sacramento held off Minnesota down the stretch.",
+    "winner": "Sacramento",
+    "winner_score": 109
+   },
+   {
+    "loser": "Phoenix",
+    "loser_score": 104,
+    "note": "The Thunder pulled away from Phoenix.",
+    "winner": "Oklahoma City",
+    "winner_score": 123
+   },
+   {
+    "loser": "Portland",
+    "loser_score": 95,
+    "note": "Dallas routed Portland at home.",
+    "tag": "Blowout",
+    "winner": "Dallas",
+    "winner_score": 129
+   },
+   {
+    "loser": "LA Clippers",
+    "loser_score": 113,
+    "note": "Houston won comfortably on the road.",
+    "winner": "Houston",
+    "winner_score": 127
+   },
+   {
+    "loser": "Milwaukee",
+    "loser_score": 119,
+    "note": "Toronto outscored Milwaukee in a high-tempo game.",
+    "winner": "Toronto",
+    "winner_score": 130
+   },
+   {
+    "loser": "Charlotte",
+    "loser_score": 103,
+    "note": "New York controlled the game in Charlotte.",
+    "winner": "New York",
+    "winner_score": 114
+   },
+   {
+    "loser": "Philadelphia",
+    "loser_score": 93,
+    "note": "Detroit’s defence smothered Philadelphia.",
+    "winner": "Detroit",
+    "winner_score": 110
+   },
+   {
+    "loser": "Orlando",
+    "loser_score": 101,
+    "note": "Chicago held on late against Orlando.",
+    "winner": "Chicago",
+    "winner_score": 106
+   }
+  ],
+  "night_of": "Thursday 10 December",
+  "notes": [
+   {
+    "headline": "A quiet midweek around the Emirates NBA Cup",
+    "source": "NBA.com",
+    "summary": "No games were on the NBA schedule on Friday the 11th or Saturday the 12th, a lull around the in-season Cup’s knockout stage, so Thursday’s 13-game slate was the week’s last full night.",
+    "url": "https://www.nba.com/nba-cup/2026/schedule"
+   }
+  ]
+ },
+ "on_this_day": {
+  "headline": "December 13, 1545: the Council of Trent opens",
+  "source": "World History Encyclopedia",
+  "summary": "In the Alpine town of Trent, a long-delayed church council finally convened to answer the Reformation. Across eighteen years and three sessions it defined Catholic teaching on scripture, grace and the sacraments and set in motion a sweeping internal reform — shaping Roman Catholicism for the next four centuries.",
+  "url": "https://www.worldhistory.org/Council_of_Trent/"
+ },
+ "quote": {
+  "author": "Augustine of Hippo",
+  "context": "The opening prayer of the Confessions. Augustine casts all human longing — the restlessness at the heart of today’s essay — as a desire that finds its rest, and so its joy, only in God.",
+  "text": "You have made us for yourself, O Lord, and our heart is restless until it rests in you.",
+  "work": "Confessions, Book I (c. 397–400)"
+ },
+ "schema": 1,
+ "sections": [
+  {
+   "id": "world",
+   "items": [
+    {
+     "headline": "Eisenkot sworn in as Israel’s prime minister, ending the Netanyahu era",
+     "source": "The Times of Israel",
+     "summary": "Former military chief of staff Gadi Eisenkot won a 58–50 Knesset vote on December 10 to become Israel’s 15th prime minister, unseating Benjamin Netanyahu and pledging “unifying and worthy” leadership.",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    },
+    {
+     "headline": "Deadly industrial explosions hit Serbia",
+     "source": "Yahoo/AFP news bulletin",
+     "summary": "Powerful blasts tore through an industrial area in Serbia, killing several people, according to the day’s international news bulletin.",
+     "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-12th-170026690.html"
+    },
+    {
+     "headline": "Passports of high-profile figures leaked online",
+     "source": "Yahoo/AFP news bulletin",
+     "summary": "An investigation was launched after passport details said to belong to Prince Harry, Meghan, Sam Altman and Bill Gates were posted online.",
+     "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-12th-170026690.html"
+    }
+   ],
+   "title": "World"
+  },
+  {
+   "id": "kenya-africa",
+   "items": [
+    {
+     "headline": "Ruto honours 944 Kenyans and announces four highway dualling projects on Jamhuri Day",
+     "source": "Kenyans.co.ke",
+     "summary": "Marking Kenya’s 63rd Jamhuri Day on December 12, President Ruto conferred state honours on 944 people and said the Nairobi–Mombasa, Mau Summit–Kisumu, Kisumu–Busia and Mau Summit–Malaba roads would be dualled to ease congestion.",
+     "url": "https://www.kenyans.co.ke/"
+    },
+    {
+     "headline": "Kenya Airways reports a cyberattack, says no customer data taken",
+     "source": "Kenyans.co.ke",
+     "summary": "The national carrier said it detected unauthorised activity on its systems but that no customer data was affected.",
+     "url": "https://www.kenyans.co.ke/"
+    },
+    {
+     "headline": "New $80m fund aims to reach eight million children across sub-Saharan Africa",
+     "source": "OkayAfrica",
+     "summary": "Save the Children Global Ventures and the Private Infrastructure Development Group reached a first close on the Generation Empowerment (GenEm) Fund, backing school infrastructure, clean energy and nutrition in up to seven countries.",
+     "url": "https://www.okayafrica.com/today-in-africa-december-10-2026-monumental-virgil-abloh-exhibition-opens-in-nyc-nigerian-artist-fidelis-joseph-wins-the-2027-frieze-los-angeles-impact-prize/1442899"
+    },
+    {
+     "headline": "South Sudan’s blind football team eyes LA 2028",
+     "source": "OkayAfrica",
+     "summary": "A side that began in 2020 with two players, now around 50, faces Mali on December 13 in Egypt at the African Championships Division I, with an Olympic place at stake.",
+     "url": "https://www.okayafrica.com/today-in-africa-december-10-2026-monumental-virgil-abloh-exhibition-opens-in-nyc-nigerian-artist-fidelis-joseph-wins-the-2027-frieze-los-angeles-impact-prize/1442899"
+    }
+   ],
+   "title": "Kenya & Africa"
+  },
+  {
+   "id": "business",
+   "items": [
+    {
+     "headline": "Oil tumbles as a 2027 glut looms",
+     "source": "Trading Economics",
+     "summary": "Brent crude fell to about $84.77 a barrel on December 11, down roughly 6% on the day and about 12% over the month, as traders bet on ample supply next year.",
+     "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+     "headline": "Wall Street closes a turbulent week narrowly higher",
+     "source": "Portfolio Terminal",
+     "summary": "The S&P 500 edged up about 0.3% to 7,066 on Friday, capping a choppy week shaped by the Fed’s rate decision, AI-funding jitters and the oil slide.",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+    },
+    {
+     "headline": "Kenya’s central bank holds its rate at 8.75%",
+     "source": "Serrari / Central Bank of Kenya",
+     "summary": "The Monetary Policy Committee held for a fifth straight meeting on December 9; November inflation was 7.6%, just above the bank’s 7.5% ceiling, and FX reserves slipped to $13.6bn.",
+     "url": "https://serrarigroup.com/ke/market-brief/2026-12-11"
+    },
+    {
+     "headline": "Kenya signs ~Sh32.7bn China loan to dual a Nairobi-area road",
+     "source": "Serrari market brief",
+     "summary": "The National Treasury agreed a loan with China to dual the Muthaiga–Kiambu–Ndumberi road, even as Nairobi says it is not pursuing a new IMF programme for now.",
+     "url": "https://serrarigroup.com/ke/market-brief/2026-12-09"
+    }
+   ],
+   "title": "Business"
+  },
+  {
+   "id": "ai",
+   "items": [
+    {
+     "headline": "AI scare: labs find weaknesses in the math behind internet encryption",
+     "source": "AI Magazine",
+     "summary": "Anthropic and OpenAI researchers separately turned up mathematical weaknesses in widely used cryptography and disclosed them privately to the US government; Anthropic has now barred Claude from being used to break encryption, and both back NSA calls to speed the shift to post-quantum standards.",
+     "url": "https://aimagazine.com/artificial-intelligence-ai/articles/anthropic-ibm-aws-this-weeks-top-five-stories-in-ai-december-week-2"
+    },
+    {
+     "headline": "Google’s Gemini will now run rivals’ models",
+     "source": "Daily Tribune",
+     "summary": "Google Cloud said on December 10 that its Gemini enterprise agent now supports Anthropic’s Claude Opus 5.5 and Sonnet 5.5, with OpenAI models due in preview — a notable thaw in the model wars.",
+     "url": "https://tribune.net.ph/2026/12/11/google-gemini-to-support-openai-anthropic-models"
+    },
+    {
+     "headline": "Rival labs propose an open standard for moving your data between AI systems",
+     "source": "AI Magazine",
+     "summary": "OpenAI, Microsoft, NVIDIA and Notion published a December 7 letter proposing “Interoperable Context” — open standards that would let users carry knowledge bases, instructions and skills between competing AI platforms.",
+     "url": "https://aimagazine.com/artificial-intelligence-ai/articles/anthropic-ibm-aws-this-weeks-top-five-stories-in-ai-december-week-2"
+    }
+   ],
+   "title": "Artificial intelligence"
+  },
+  {
+   "id": "industry",
+   "items": [
+    {
+     "headline": "Memory crunch sends refurbished-PC sales surging",
+     "source": "TechSpot",
+     "summary": "With DRAM and NAND makers diverting capacity to AI data centres, RAM has turned scarce and new PCs pricier; UK refurbished sales doubled year on year in Q4 and GPU prices have risen by up to 40%. Directly relevant to a refurbisher: it pushes buyers toward affordable used machines and upgrade work.",
+     "url": "https://www.techspot.com/news/111361-refurbished-pc-sales-surge-europe-memory-shortages-drive.html"
+    },
+    {
+     "headline": "PC shipments slump as data-centre investment surges",
+     "source": "Resource Recycling",
+     "summary": "Spending is pouring into AI data centres while conventional PC shipments slide — a shift that is reshaping where hardware, and eventually e-waste, flows, and that firms living off device refresh cycles will feel.",
+     "url": "https://resource-recycling.com/e-scrap/2026/11/04/pc-shipments-slump-as-data-center-investment-surges/"
+    },
+    {
+     "headline": "Second-hand laptops go mainstream amid the memory crunch",
+     "source": "The Register",
+     "summary": "Analysts say the refurbished market has moved from niche to mainstream as memory shortages lift new-device prices — a structural tailwind for resale and IT-support businesses.",
+     "url": "https://www.theregister.com/2026/02/16/refurbished_pcs_memory_crunch/"
+    },
+    {
+     "headline": "Kenya’s parliament approves a cybercrime treaty",
+     "source": "Kenyans.co.ke",
+     "summary": "Lawmakers backed an international agreement meant to help investigators pursue online fraud, identity theft and hacking — a policy shift that touches every IT-services and security provider in the country.",
+     "url": "https://www.kenyans.co.ke/"
+    }
+   ],
+   "title": "Industry pulse"
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "headline": "NASA’s Roman Space Telescope reveals its first images",
+     "source": "Sci.News",
+     "summary": "NASA unveiled the first views from the Nancy Grace Roman Space Telescope on December 7 at the American Geophysical Union meeting, opening a wide-field survey instrument built to map the sky for dark energy and exoplanets.",
+     "url": "https://www.sci.news/astronomy/first-roman-images-15248.html"
+    },
+    {
+     "headline": "Tardigrades survive Mars-like conditions",
+     "source": "Sci.News",
+     "summary": "In new experiments, dormant tardigrades withstood Mars-like air and pressure plus heavy radiation for up to four weeks, extending what is known about the limits of life.",
+     "url": "https://www.sci.news/biology/mars-tardigrades-15238.html"
+    },
+    {
+     "headline": "Venus was probably never habitable for long",
+     "source": "Sci.News",
+     "summary": "A modelling study suggests Venus’s spin and climate worked against each other, leaving at most a 300-million-year window for life — a caution for how we read “habitable zone” planets elsewhere.",
+     "url": "https://www.sci.news/space/venus-habitability-15245.html"
+    }
+   ],
+   "title": "Science & discovery"
+  },
+  {
+   "id": "fiction",
+   "items": [
+    {
+     "author": "Mongo Beti",
+     "cta": "Read the story",
+     "headline": "from Love Will Wilt in Too Much Sun",
+     "meta": "Cameroon · 1999 · translated from French by C. Dickson · novel excerpt",
+     "source": "Words Without Borders",
+     "summary": "In a Cameroonian city unsettled by a respected scientist’s suspicious death, a hard-drinking journalist quarrels with his volatile lover — a biting scene from the last novel of one of Cameroon’s great satirists. Content note: heavy drinking, profanity and slurs, political repression.",
+     "tag": "From the archive",
+     "url": "https://wordswithoutborders.org/read/article/2005-03/from-love-will-wilt-in-too-much-sun/"
+    },
+    {
+     "author": "David Jaomanoro",
+     "cta": "Read the story",
+     "headline": "Wife Sold at Auction",
+     "meta": "Madagascar · 2015 · translated from French by Margaret Besser · novel excerpt",
+     "source": "Words Without Borders",
+     "summary": "A former rickshaw driver in the Malagasy town of Toliara recalls how he and his wife slid from a comfortable life into a makeshift shelter on the street. Content note: poverty and hunger.",
+     "tag": "Recent",
+     "url": "https://wordswithoutborders.org/read/article/2015-12/december-2015-wife-sold-at-auction-david-jaomanoro-margaret-besser/"
+    },
+    {
+     "author": "Magunga Williams",
+     "cta": "Read the story",
+     "headline": "Named by the Clouds",
+     "meta": "Kenya · 2025 · personal essay",
+     "source": "Magunga (blog)",
+     "summary": "A Kenyan writer looks back on the pregnancies his family lost, the grief he learned to carry quietly, and the traditions that surround naming a child. Content note: pregnancy loss and the death of children.",
+     "tag": "True story",
+     "url": "https://www.magunga.com/named-by-the-clouds-by-magunga/"
+    }
+   ],
+   "title": "Fiction & stories"
+  }
+ ],
+ "weekday": "Sunday"
+}
