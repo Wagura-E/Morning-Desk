@@ -1,6 +1,6 @@
 {
  "_about": "Free-to-read African fiction and storytelling for The Morning Desk. status 'verified' = full text confirmed free on the date in 'checked'; 'candidate' = from a reliable listing, must be opened and confirmed before featuring. used_on = dates featured. Regions: North, West, Central, East, Southern, Islands. Eras: ancient (before AD 500), early (500-1899), classic (1900-1959), modern (1960-1999), contemporary (2000 on), by first publication. kind: 'fiction' or 'true' (creative nonfiction: memoir, personal essay, narrative reportage, true stories).",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "stories": [
   {
    "id": "anonymous-egyptian-scribe-the-shipwrecked-sailor",
@@ -225,7 +225,9 @@
    "teaser": "Three visions, set in an African desert, of a woman's long struggle toward freedom, from the author of The Story of an African Farm.",
    "status": "verified",
    "checked": "2026-12-12",
-   "used_on": [],
+   "used_on": [
+    "2026-12-14"
+   ],
    "kind": "fiction"
   },
   {
@@ -2512,7 +2514,9 @@
    "teaser": "A politician arrives to celebrate a village's first electricity, but the elders have heard promises like this before.",
    "status": "verified",
    "checked": "2026-12-12",
-   "used_on": [],
+   "used_on": [
+    "2026-12-14"
+   ],
    "kind": "fiction"
   },
   {
@@ -2712,7 +2716,9 @@
    "teaser": "A young writer leaves Cape Town for a year back in Kenya and Uganda, re-seeing home on the way to a long-awaited family gathering.",
    "status": "verified",
    "checked": "2026-12-12",
-   "used_on": []
+   "used_on": [
+    "2026-12-14"
+   ]
   },
   {
    "id": "leo-africanus-al-hasan-al-wazzan-the-history-and-description-of-africa-book-vii-",

@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-14",
+  "weekday": "Monday",
+  "banner": "Australia's lost war against emus",
+  "essay_kind": "Theology",
+  "essay_title": "The Long Advent",
+  "fiction_urls": [
+   "https://www.gutenberg.org/ebooks/1439",
+   "https://flashfictionghana.com/2020/08/04/a-story-that-ends-in-light-by-fui-can-tamakloe/",
+   "https://jacana.co.za/wp-content/uploads/2021/05/Twenty-Years-of-the-Caine-Prize-Discovering-Home.pdf"
+  ],
+  "fiction_authors": [
+   "Olive Schreiner",
+   "Fui Can-Tamakloe",
+   "Binyavanga Wainaina"
+  ]
+ },
+ {
   "date": "2026-12-13",
   "weekday": "Sunday",
   "banner": "The platypus’s hidden color trick",

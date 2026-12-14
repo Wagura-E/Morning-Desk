@@ -27,33 +27,41 @@
  ],
  "essay_urls": [],
  "fiction_urls": [
-  "https://wordswithoutborders.org/read/article/2005-03/from-love-will-wilt-in-too-much-sun/",
-  "https://wordswithoutborders.org/read/article/2015-12/december-2015-wife-sold-at-auction-david-jaomanoro-margaret-besser/",
-  "https://www.magunga.com/named-by-the-clouds-by-magunga/"
+  "https://www.gutenberg.org/ebooks/1439",
+  "https://flashfictionghana.com/2020/08/04/a-story-that-ends-in-light-by-fui-can-tamakloe/",
+  "https://jacana.co.za/wp-content/uploads/2021/05/Twenty-Years-of-the-Caine-Prize-Discovering-Home.pdf"
  ],
  "last_fiction_authors": [
-  "Mongo Beti",
-  "David Jaomanoro",
-  "Magunga Williams"
+  "Olive Schreiner",
+  "Fui Can-Tamakloe",
+  "Binyavanga Wainaina"
  ],
  "fiction_region_last": {
   "North": "2026-12-12",
-  "East": "2026-12-13",
+  "East": "2026-12-14",
   "Central": "2026-12-13",
-  "Islands": "2026-12-13"
+  "Islands": "2026-12-13",
+  "Southern": "2026-12-14",
+  "West": "2026-12-14"
  },
  "fiction_author_last": {
   "anonymous egyptian scribe": "2026-12-12",
   "jackson biko": "2026-12-12",
   "mongo beti": "2026-12-13",
   "david jaomanoro": "2026-12-13",
-  "magunga williams": "2026-12-13"
+  "magunga williams": "2026-12-13",
+  "olive schreiner": "2026-12-14",
+  "fui can-tamakloe": "2026-12-14",
+  "binyavanga wainaina": "2026-12-14"
  },
  "fiction_url_last": {
   "anonymous-egyptian-scribe-the-shipwrecked-sailor": "2026-12-12",
   "jackson-biko-small-hotels-big-skies": "2026-12-12",
   "mongo-beti-from-love-will-wilt-in-too-much-sun": "2026-12-13",
   "david-jaomanoro-wife-sold-at-auction": "2026-12-13",
-  "magunga-williams-named-by-the-clouds": "2026-12-13"
+  "magunga-williams-named-by-the-clouds": "2026-12-13",
+  "olive-schreiner-three-dreams-in-a-desert-from-dreams": "2026-12-14",
+  "fui-can-tamakloe-a-story-that-ends-in-light": "2026-12-14",
+  "binyavanga-wainaina-discovering-home-opening": "2026-12-14"
  }
 }

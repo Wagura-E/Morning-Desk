@@ -1,0 +1,362 @@
+{
+ "banner": {
+  "headline": "The year Australia went to war with emus, and lost",
+  "source": "National Geographic",
+  "summary": "In 1932 the Australian military sent soldiers with machine guns to cull tens of thousands of crop-raiding emus in Western Australia. The birds scattered into small groups, proved almost impossible to hit, and outlasted the campaign. The army withdrew, and the emus were widely reckoned the winners of what became known as the Great Emu War.",
+  "url": "https://www.nationalgeographic.com/history/article/australian-emu-war-history"
+ },
+ "date": "2026-12-14",
+ "essay": {
+  "body": [
+   "There is a peculiar logic to the weeks before Christmas. The shops fill, the calendars count down, and the Church, almost perversely, asks its people to wait. Advent, from the Latin adventus, a coming or an arrival, is not yet the feast. It is the vigil before it, four weeks of deliberate anticipation in which the central instruction is to hold still. In a culture that treats waiting as dead time, something to be optimised away, the season makes an odd claim: that waiting is not the absence of the thing but part of it, and that learning to wait well might be a spiritual accomplishment in its own right.",
+   "Augustine understood longing better than almost anyone. Near the opening of the Confessions, written around the year 397, he gives the sentence the rest of the book spends thirteen volumes unpacking: you have made us for yourself, and our heart is restless until it rests in you. The restlessness is not a malfunction to be cured but a compass; it points. And in the eleventh book he turns to the puzzle of time itself, confessing that what then is time? If no one asks me, I know; if I wish to explain it to one who asks, I know not, and concluding that we measure time only in the soul, in memory stretched toward expectation. To wait, for Augustine, is to live in the gap between what we remember and what we hope, which is only another way of saying that it is to be human.",
+   "Christianity's strangest claim is that the God who made time entered it. The eternal, by definition outside succession, took up residence inside a particular womb, in a particular province of a particular empire, on a datable afternoon. Soren Kierkegaard, writing in 1844 under the title Philosophical Fragments, called this the absolute paradox: that the eternal should become historical, that God should appear in the moment, the blink of an eye that is nonetheless decisive for all eternity. Reason, he said, cannot think this; it can only collide with it. The Incarnation is not a truth we reason our way up to but one that arrives, from outside, and waits to be received.",
+   "Why did the early Church insist so fiercely that God had truly entered, and not merely seemed to? Because everything depended on the completeness of the arrival. Athanasius of Alexandria, in his treatise On the Incarnation, put the stakes in a single scandalous line: God became man that we might be made God. Decades later Gregory of Nazianzus, defending the full humanity of Christ against those who would trim it, gave the principle its sharpest form in his letter to Cledonius: that which he has not assumed he has not healed. A God who only pretended to wait, to hunger, to grieve, would have left those regions of our lives untouched. The logic of Advent is that nothing human is beneath the arrival.",
+   "No one has described the posture of waiting more precisely than Dietrich Bonhoeffer, writing from a Berlin prison cell in the Advent of 1943. A prison cell, in which one waits, hopes, does various unessential things, and is completely dependent on the fact that the door of freedom has to be opened from outside, he wrote to his friend Eberhard Bethge, is not a bad picture of Advent. It is a devastating image precisely because Bonhoeffer could not open his own door. The waiting he describes is not the confident patience of someone who knows the timetable. It is the harder kind: dependence on a deliverance one cannot engineer.",
+   "The African theological tradition has its own quarrel with time, and its own gift to this question. John Mbiti, the Kenyan scholar whose African Religions and Philosophy appeared in 1969, argued, controversially, and his thesis has been much debated since, that traditional African thought was oriented overwhelmingly toward the present and the past, the richly inhabited realms he called Sasa and Zamani, with little sense of a long future. Whatever one makes of the particulars, his larger instinct survives in later writers: that the gospel arrives not to erase a people's sense of time but to open it toward a future it did not have. Kwame Bediako, the Ghanaian theologian, spent his life arguing that the Incarnation is the warrant for exactly this, that God's willingness to be born in one particular place and tongue is what makes every place and tongue a fit home for the faith. The arrival is always local.",
+   "All of which reframes patience as something other than passivity. To wait, in this tradition, is not to do nothing; it is to live as though the promised thing were real and simply not yet visible, what later theologians would call the already and the not yet. Hope, Jurgen Moltmann wrote in his Theology of Hope in 1964, is not a sedative but a goad; it makes the present uncomfortable by comparison with what is coming, and so refuses to make peace with things as they are. The one who waits well is not the one who has given up but the one who keeps the door unlocked.",
+   "Which is, in the end, the quiet argument of the season. We spend most of our lives in the gap Augustine described, between memory and expectation, between a promise heard and a promise kept. Advent does not pretend otherwise. It simply insists that the waiting is not empty, that the arrival has already happened once and may be trusted to happen again, and that the most honest thing a person can do in the meantime is to keep watch, and to hold the door open from the inside while trusting that it will be opened from without."
+  ],
+  "dek": "In the weeks before Christmas the Church rehearses an old discipline: waiting. It is worth asking why patience, of all things, sits at the centre of a faith about God entering time.",
+  "kind": "Theology",
+  "reading_minutes": 5,
+  "title": "The Long Advent"
+ },
+ "generated_at": "2026-12-14T03:05:13Z",
+ "generator": "claude",
+ "markets": {
+  "as_of": "12 December 2026",
+  "rows": [
+   {
+    "change": "softer, past 130",
+    "dir": "down",
+    "label": "USD / KES (CBK)",
+    "value": "130.19"
+   },
+   {
+    "change": "-0.1% day",
+    "dir": "down",
+    "label": "NSE All-Share (NASI)",
+    "value": "233.77"
+   },
+   {
+    "change": "down ~4% on oil slide",
+    "dir": "down",
+    "label": "Brent crude",
+    "value": "$84.77/bbl"
+   },
+   {
+    "change": "+1.7%",
+    "dir": "up",
+    "label": "Gold",
+    "value": "$3,744/oz"
+   },
+   {
+    "change": "down sharply",
+    "dir": "down",
+    "label": "Bitcoin",
+    "value": "~$47,700"
+   },
+   {
+    "change": "+0.3% day (-2.9% post-Fed)",
+    "dir": "up",
+    "label": "S&P 500",
+    "value": "7,066"
+   },
+   {
+    "change": "near multi-year highs",
+    "dir": "flat",
+    "label": "US 10-yr Treasury",
+    "value": "4.89%"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Central Bank of Kenya",
+    "url": "https://www.centralbank.go.ke/exchange-rates/"
+   },
+   {
+    "name": "Mansa Markets (NSE)",
+    "url": "https://www.mansamarkets.com/kenya/summary/2026-12-11"
+   },
+   {
+    "name": "Report.az market indicators",
+    "url": "https://report.az/en/finance/key-indicators-of-world-stock-and-currency-markets-12-12-2026"
+   },
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
+   },
+   {
+    "name": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/us-futures-sink-and-global-stocks-are-mixed-after-the-fed-hikes-rates/"
+   }
+  ]
+ },
+ "nba": {
+  "games": [
+   {
+    "loser": "Bucks",
+    "loser_score": 103,
+    "note": "Memphis led by as many as 35 in a 33-point demolition of Milwaukee.",
+    "tag": "Blowout",
+    "winner": "Grizzlies",
+    "winner_score": 136
+   },
+   {
+    "loser": "Jazz",
+    "loser_score": 123,
+    "note": "Denver's offence rolled past Utah for a 14-point win.",
+    "winner": "Nuggets",
+    "winner_score": 137
+   },
+   {
+    "loser": "Suns",
+    "loser_score": 119,
+    "note": "Minnesota pulled away from Phoenix in the second half.",
+    "winner": "Timberwolves",
+    "winner_score": 131
+   },
+   {
+    "loser": "76ers",
+    "loser_score": 100,
+    "note": "Orlando cruised past Philadelphia by 18.",
+    "winner": "Magic",
+    "winner_score": 118
+   },
+   {
+    "loser": "Cavaliers",
+    "loser_score": 106,
+    "note": "Golden State handled Cleveland by 10.",
+    "winner": "Warriors",
+    "winner_score": 116
+   },
+   {
+    "loser": "Trail Blazers",
+    "loser_score": 114,
+    "note": "Atlanta edged Portland by seven.",
+    "winner": "Hawks",
+    "winner_score": 121
+   },
+   {
+    "loser": "Knicks",
+    "loser_score": 98,
+    "note": "Miami held off New York down the stretch.",
+    "winner": "Heat",
+    "winner_score": 104
+   },
+   {
+    "loser": "Wizards",
+    "loser_score": 90,
+    "note": "A low-scoring grind went Charlotte's way.",
+    "winner": "Hornets",
+    "winner_score": 96
+   }
+  ],
+  "night_of": "Friday 12 December",
+  "notes": [
+   {
+    "headline": "Eight-game Friday card completed, none to overtime",
+    "source": "Champs or Chumps",
+    "summary": "All eight games on the December 12 slate finished in regulation; Memphis's 33-point rout of Milwaukee was the night's most lopsided result.",
+    "url": "https://champsorchumps.us/scores/nba/december-12-2026"
+   }
+  ]
+ },
+ "on_this_day": {
+  "headline": "December 14, 1911: Roald Amundsen's team becomes the first to reach the South Pole",
+  "source": "timeanddate.com",
+  "summary": "After a dash by ski and dog-sled across the Antarctic ice, the Norwegian explorer Roald Amundsen and four companions planted their flag at the geographic South Pole, beating Robert Falcon Scott's British party by about five weeks. Scott's team reached the pole in January 1912 but died on the return journey.",
+  "url": "https://www.timeanddate.com/on-this-day/december/14"
+ },
+ "quote": {
+  "author": "Augustine of Hippo",
+  "context": "Preaching on the First Epistle of John, Augustine argued that God delays the full vision of himself precisely in order to enlarge our desire for it; desire, for him, is the soul's stretching exercise rather than the enemy of faith. It is a fitting word for Advent, the season of holy waiting.",
+  "text": "The whole life of the good Christian is a holy longing.",
+  "work": "Homilies on the First Epistle of John, Tractate 4 (c. AD 407)"
+ },
+ "schema": 1,
+ "sections": [
+  {
+   "id": "world",
+   "items": [
+    {
+     "headline": "US House votes to bar war on Iran without Congress's approval",
+     "source": "Reuters",
+     "summary": "The US House of Representatives narrowly passed, 213-208, a resolution requiring that any military action against Iran be authorised by Congress, a rare bipartisan check on the executive's war powers.",
+     "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"
+    },
+    {
+     "headline": "Ukraine, US and Europe weigh fresh peace talks with Russia",
+     "source": "Al Jazeera",
+     "summary": "Ukrainian, American and European officials agreed on positions for the next negotiating rounds to end the war, with a missile-defence coalition for Kyiv set to meet in Paris on December 16, even as Washington publicly aired frustration with Kyiv.",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+     "headline": "Time names Anthropic's Dario Amodei Person of the Year",
+     "source": "Reuters",
+     "summary": "Time magazine chose Anthropic chief executive Dario Amodei as its 2026 Person of the Year, citing his role in steering the rapid rise of artificial intelligence.",
+     "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"
+    }
+   ],
+   "title": "World"
+  },
+  {
+   "id": "kenya-africa",
+   "items": [
+    {
+     "headline": "Ruto doubles Inua Jamii cash transfers to KSh4,000",
+     "source": "The Kenya Times",
+     "summary": "At Jamhuri Day celebrations in Nairobi on December 12, President William Ruto said monthly social-protection payments to 1.7 million vulnerable Kenyans will double from KSh2,000 to KSh4,000, effective March 2027.",
+     "url": "https://thekenyatimes.com/latest-kenya-times-news/ruto-raises-monthly-payments-for-1-7-million-kenyans/"
+    },
+    {
+     "headline": "Health-worker stipends doubled; internships to grow tenfold",
+     "source": "The Kenya Times",
+     "summary": "In the same Jamhuri Day address, Ruto said the state will double its monthly stipend for 107,000 community health workers to KSh5,000 from March 2027, and expand the public-service internship scheme from 8,000 to 100,000 places a year from January.",
+     "url": "https://thekenyatimes.com/latest-kenya-times-news/ruto-double-stipends/"
+    },
+    {
+     "headline": "New fighting flares in eastern DR Congo near Uvira",
+     "source": "Human Rights Watch",
+     "summary": "Human Rights Watch warned on December 11 that a renewed, M23-led offensive in South Kivu is again endangering civilians, with heavy weapons and armed drones used in populated areas and families displaced only a year ago forced to flee once more.",
+     "url": "https://www.hrw.org/news/2026/12/11/new-fighting-in-dr-congo-renews-concerns-for-protection-of-civilians"
+    }
+   ],
+   "title": "Kenya & Africa"
+  },
+  {
+   "id": "business",
+   "items": [
+    {
+     "headline": "Fed raises rates to fight inflation, signals more to come",
+     "source": "BNN Bloomberg",
+     "summary": "The US Federal Reserve lifted interest rates on December 9 to rein in inflation and signalled two further hikes were likely next year, a hawkish turn that unsettled investors.",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/us-futures-sink-and-global-stocks-are-mixed-after-the-fed-hikes-rates/"
+    },
+    {
+     "headline": "Wall Street tumbles as Treasury yields push toward 5%",
+     "source": "BNN Bloomberg",
+     "summary": "US stocks fell sharply after the decision, with the S&P 500 down about 2.9% and the Dow off more than 3% on December 10, before steadying by week's end; the 10-year Treasury yield touched 4.99%.",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/us-futures-sink-and-global-stocks-are-mixed-after-the-fed-hikes-rates/"
+    },
+    {
+     "headline": "Bitcoin slides toward $47,000 as risk appetite cools",
+     "source": "CoinDesk",
+     "summary": "Bitcoin fell to around $47,700 as higher yields and the hawkish Fed sapped demand for risk assets, while crude oil also slid.",
+     "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
+    }
+   ],
+   "title": "Business"
+  },
+  {
+   "id": "ai",
+   "items": [
+    {
+     "headline": "AI scare: unreleased models expose cracks in encryption math",
+     "source": "MarketingProfs AI Update",
+     "summary": "OpenAI and Anthropic disclosed that unreleased models found weaknesses in the mathematics underlying some encryption, prompting calls to speed migration to post-quantum cryptography; both say there is no immediate threat. Reports also say the NSA has quietly asked some labs to pause or delay certain releases.",
+     "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
+    },
+    {
+     "headline": "Google's Gemini agent for Workspace now runs Claude, keeps working offline",
+     "source": "MarketingProfs AI Update",
+     "summary": "Google began rolling out a Gemini agent for Workspace that can keep working after a user closes their laptop, and now supports Anthropic's Claude Opus 5.5 and Sonnet 5.5, with OpenAI models in preview.",
+     "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
+    },
+    {
+     "headline": "AI scare: FBI says AI-assisted intrusions reach deep in under three hours",
+     "source": "MarketingProfs AI Update",
+     "summary": "The FBI reported cyberattacks using AI that reached privileged system access in less than three hours, and an EY survey found 99% of organisations running AI agents had a failure or near-miss in the past year.",
+     "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
+    }
+   ],
+   "title": "Artificial intelligence"
+  },
+  {
+   "id": "industry",
+   "items": [
+    {
+     "headline": "DDR5 stuck near $440; TrendForce sees no real relief until 2028",
+     "source": "Notebookcheck",
+     "summary": "Benchmark DDR5 memory is holding around $440 a kit as the AI-data-centre buildout keeps demand high, and analysts at TrendForce expect prices to ease only around 2028. For a refurbisher, that means used-RAM stock and upgrade pricing stay elevated well into 2027.",
+     "url": "https://www.notebookcheck.net/DDR5-RAM-stays-near-440-as-TrendForce-sees-2028-drop.1470130.0.html"
+    },
+    {
+     "headline": "DRAM module prices up 13 to 18% in a week; SSDs steadier",
+     "source": "Shattered.io",
+     "summary": "A December 9 price check found DRAM module prices rose 13 to 18% over the week while client SSD prices climbed under 5%, a reminder that memory, not storage, is the pinch point squeezing new-PC costs.",
+     "url": "https://shattered.io/ram-vs-ssd-upgrade-dram-up-13-18-percent-client-ssd-under-5-percent-dec-9/"
+    },
+    {
+     "headline": "Refurbished-PC demand climbs as new hardware gets pricier",
+     "source": "TechSpot",
+     "summary": "With RAM and SSD costs driven up by AI demand, second-hand and refurbished PC sales have surged across Europe in recent months, with UK refurbished sales reported to have doubled year-on-year. The squeeze on new machines is steering buyers toward exactly the market Deed serves.",
+     "url": "https://www.techspot.com/news/111361-refurbished-pc-sales-surge-europe-memory-shortages-drive.html"
+    }
+   ],
+   "title": "Industry pulse"
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "headline": "A 50-year solar-wind puzzle may finally be solved",
+     "source": "ScienceDaily",
+     "summary": "A Smithsonian-led team reported in The Astrophysical Journal that sound waves near the Sun's surface, followed by magnetic Alfven waves farther out, together heat and accelerate the solar wind, which reaches millions of degrees instead of cooling. The evidence came from coordinated telescope and spacecraft observations during the April 2024 total eclipse.",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
+    },
+    {
+     "headline": "Vera C. Rubin Observatory formally opens in Chile",
+     "source": "Next Horizon",
+     "summary": "The US National Science Foundation and Department of Energy marked the official opening of the Rubin Observatory, whose decade-long survey will image the southern sky again and again to catch anything that moves, brightens, fades or newly appears, and alert astronomers in near real time.",
+     "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-12-2026.html"
+    },
+    {
+     "headline": "Tiny immune-cell clusters linked to survival in brain-tumour trial",
+     "source": "Next Horizon",
+     "summary": "Researchers at MD Anderson reported that small clusters of three immune cells, dubbed triads, in glioma samples were associated with longer survival, a clue to why some patients respond better to cancer-fighting virotherapy. The link is an association, not yet proven cause.",
+     "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-12-2026.html"
+    }
+   ],
+   "title": "Science & discovery"
+  },
+  {
+   "id": "fiction",
+   "items": [
+    {
+     "author": "Olive Schreiner",
+     "cta": "Read the story",
+     "headline": "Three Dreams in a Desert",
+     "meta": "South Africa · 1890 · allegory",
+     "source": "Project Gutenberg",
+     "summary": "Three visions set in an African desert trace a woman's long march toward freedom, from the author of The Story of an African Farm. A short, incandescent allegory that reads as freshly now as it did more than a century ago.",
+     "tag": "From the archive",
+     "url": "https://www.gutenberg.org/ebooks/1439"
+    },
+    {
+     "author": "Fui Can-Tamakloe",
+     "cta": "Read the story",
+     "headline": "A Story That Ends in Light",
+     "meta": "Ghana · 2020 · flash fiction",
+     "source": "Flash Fiction Ghana",
+     "summary": "A politician arrives to switch on a village's first electricity, but the elders have heard such promises before. A wry, compact fable about power of two kinds.",
+     "tag": "Recent",
+     "url": "https://flashfictionghana.com/2020/08/04/a-story-that-ends-in-light-by-fui-can-tamakloe/"
+    },
+    {
+     "author": "Binyavanga Wainaina",
+     "cta": "Read the story",
+     "headline": "Discovering Home",
+     "meta": "Kenya · 2001 · memoir · Caine Prize 2002",
+     "source": "Jacana Media",
+     "summary": "A young writer leaves Cape Town for a year back in Kenya and Uganda, re-seeing home along the road to a long-awaited family gathering. The piece that announced one of East Africa's great modern voices.",
+     "tag": "True story",
+     "url": "https://jacana.co.za/wp-content/uploads/2021/05/Twenty-Years-of-the-Caine-Prize-Discovering-Home.pdf"
+    }
+   ],
+   "title": "Fiction & stories"
+  }
+ ],
+ "weekday": "Monday"
+}
